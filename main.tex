@@ -1,0 +1,655 @@
+% =====================================================================
+% PLANTILLA – TAREAS DE SEGURIDAD, LABORATORIO DE QUÍMICA ORGÁNICA I
+% Compilar con pdfLaTeX o LuaLaTeX.
+% Uso: copiar el bloque "Tarea de ejemplo" por cada tarea y editar.
+% =====================================================================
+\documentclass[11pt,letterpaper]{article}
+
+% ---------- Paquetes ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{lmodern}
+\usepackage[expansion=false]{microtype}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{environ}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{amsmath}
+\usepackage[most]{tcolorbox}
+\usepackage[colorlinks=true,linkcolor=azul,urlcolor=azul,citecolor=azul]{hyperref}
+
+% ---------- Datos del documento (EDITAR) ----------
+\newcommand{\autor}{Emerson Alexander Porras Otalora}
+\newcommand{\codigo}{1000327754}
+\newcommand{\curso}{Laboratorio de Química Orgánica I}
+\newcommand{\grupo}{Grupo 2}
+\newcommand{\docente}{Luz Mary Salazar}
+\newcommand{\universidad}{Universidad Nacional de Colombia}
+\newcommand{\fecha}{\today}
+
+% ---------- Colores ----------
+\definecolor{azul}{HTML}{1F4E79}
+\definecolor{gris}{HTML}{F2F2F2}
+
+% ---------- Encabezado y pie ----------
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\curso}
+\rhead{\small Tareas de Seguridad}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\headheight}{14pt}
+
+% ---------- Formato de párrafo ----------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\captionsetup{font=small,labelfont=bf}
+
+% ---------- Macros ----------
+
+% Inicia una tarea en página nueva: \tarea{número}{título}
+\newcommand{\tarea}[2]{%
+\clearpage
+  \begin{tcolorbox}[colback=azul!8,colframe=azul,boxrule=0.8pt,arc=2pt]
+    {\large\bfseries Tarea #1}\\[2pt]{\Large\bfseries #2}
+  \end{tcolorbox}
+  \addcontentsline{toc}{section}{Tarea #1. #2}
+}
+
+% Resumen escrito previo a cada tarea (vale 0,25)
+\newtcolorbox{resumen}{colback=gris,colframe=azul!60,boxrule=0.5pt,arc=2pt,
+  title={Resumen previo},fonttitle=\bfseries\small}
+
+% Imagen con marcador si el archivo aún no existe:
+% \figura[ancho relativo]{archivo}{leyenda}
+\newcommand{\figura}[3][0.6]{%
+  \begin{figure}[H]
+    \centering
+    \IfFileExists{#2}%
+      {\includegraphics[width=#1\textwidth]{#2}}%
+      {\fbox{\parbox[c][4cm][c]{#1\textwidth}{\centering\itshape Imagen pendiente:\\\texttt{\detokenize{#2}}}}}
+    \caption{#3}
+  \end{figure}
+}
+
+% Tabla estándar: \begin{tablaestandar}{columnas}{leyenda} ... \end{tablaestandar}
+\NewEnviron{tablaestandar}[2]{%
+  \begin{table}[H]
+    \centering
+    \caption{#2}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabularx}{\textwidth}{#1}
+    \toprule
+    \BODY
+    \bottomrule
+    \end{tabularx}
+  \end{table}
+}
+
+% ---------- Documento ----------
+\begin{document}
+
+% ---------- Portada ----------
+\begin{titlepage}
+  \centering
+  \vspace*{2cm}
+  {\Large\bfseries\universidad\par}
+  {\large Facultad de Ciencias – Departamento de Química\par}
+  \vspace{1.5cm}
+  \IfFileExists{logo_unal.png}{\includegraphics[width=0.25\textwidth]{logo_unal.png}\par}{} % opcional: logo
+  \vspace{1.5cm}
+  {\Huge\bfseries Tareas de Seguridad\par}
+  \vspace{0.5cm}
+  {\Large\curso\par}
+  \vspace{2cm}
+  \begin{tabular}{rl}
+    \textbf{Estudiante:} & \autor   \\
+    \textbf{Código:}     & \codigo  \\
+    \textbf{Grupo:}      & \grupo   \\
+    \textbf{Docente:}    & \docente \\
+    \textbf{Fecha:}      & \fecha
+  \end{tabular}
+  \vfill
+  {\large Bogotá D.C., Colombia\par}
+\end{titlepage}
+
+\tableofcontents
+
+% =====================================================================
+% TAREA DE EJEMPLO (copiar y editar por cada tarea)
+% =====================================================================
+\tarea{1}{Compromiso: seguridad y comportamiento en el laboratorio}
+
+\begin{resumen}
+  Escribir aquí el resumen previo de la tarea (3--6 líneas).
+\end{resumen}
+
+\subsection*{a) Qué hacer en caso de accidentes}
+\begin{enumerate}[label=\arabic*.,leftmargin=1.5em,itemsep=2pt]
+  \item Primer paso.
+  \item Segundo paso.
+\end{enumerate}
+
+\subsection*{b) Figura con explicación}
+\figura[0.5]{imagenes/pera_pipeteo.png}{Pera de succión para pipetear.}
+
+\subsection*{c) Tabla de ejemplo}
+\begin{tablaestandar}{lXX}{Ejemplo de tabla con tres columnas.}
+  \textbf{Concepto} & \textbf{Definición} & \textbf{Uso}\\
+  \midrule
+  Ejemplo 1 & Definición & Aplicación\\
+  Ejemplo 2 & Definición & Aplicación\\
+\end{tablaestandar}
+
+% =====================================================================
+% SIGUIENTE TAREA
+% =====================================================================
+\tarea{2}{Clasificación de sustancias químicas}
+
+\begin{resumen}
+  Resumen previo de la tarea 2.
+\end{resumen}
+
+\subsection*{a) Sistema Globalmente Armonizado (SGA)}
+Contenido\ldots
+
+% ... continuar con las tareas 3 a 21 copiando el mismo esquema ...
+
+% =====================================================================
+% TAREA 3
+% =====================================================================
+\tarea{3}{Frases H (Indicaciones de Peligro): rasgos específicos según el SGA}
+
+\begin{resumen}
+  Una indicación de peligro (frase H) es una declaración asignada a una clase y categoría de peligro que describe la naturaleza del peligro que presenta un producto químico y, cuando corresponde, su grado de gravedad. Cada frase se identifica con la letra H seguida de tres dígitos: el primero indica el tipo de peligro (físico, para la salud o para el medio ambiente) y los dos siguientes corresponden a la numeración consecutiva según las propiedades intrínsecas de la sustancia o mezcla.
+\end{resumen}
+
+\subsection*{a) Definición y propósito}
+Una indicación de peligro (frase H) es una declaración asignada a una clase y categoría de peligro que describe la naturaleza del peligro que presenta un producto químico y, cuando corresponde, su grado de gravedad.
+
+\subsection*{b) Estructura y codificación alfanumérica}
+Cada frase H se identifica mediante una clave alfanumérica compuesta por la letra \textbf{«H»} (del inglés \textit{hazard statement}) seguida de tres dígitos.
+
+\textbf{Primer dígito (tipo de peligro):} designa el grupo principal de peligro al que corresponde la indicación.
+
+\begin{tablaestandar}{cXX}{Significado del primer dígito de las frases H.}
+  \textbf{Primer dígito} & \textbf{Tipo de peligro} & \textbf{Ejemplos}\\
+  \midrule
+  2 & Peligros físicos & Explosivos, inflamables, comburentes.\\
+  3 & Peligros para la salud humana & Toxicidad aguda, corrosión cutánea, carcinogenicidad.\\
+  4 & Peligros para el medio ambiente & Toxicidad acuática, daño a la capa de ozono.\\
+\end{tablaestandar}
+
+\textbf{Dos dígitos siguientes:} corresponden a la numeración consecutiva de los peligros según las propiedades intrínsecas de la sustancia o mezcla, tales como la explosividad (códigos 200 a 210) o la inflamabilidad (códigos 220 a 230).
+
+\subsection*{c) Rasgos específicos y reglas de aplicación}
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+  \item \textbf{Función exclusiva de referencia:} los códigos alfanuméricos se utilizan únicamente para efectos de referencia administrativa o de clasificación; no forman parte del texto de la indicación de peligro y no deben utilizarse en sustitución del texto explicativo en la etiqueta.
+  \item \textbf{Vinculación directa con la categoría de peligro:} cada frase H está directamente relacionada con la categoría de peligro de la sustancia, de modo que expresa de forma precisa el nivel de severidad técnica. Por ejemplo, en el caso de la carcinogenicidad se distingue la frase H350 («Puede provocar cáncer») para las categorías 1A/1B de la frase H351 («Susceptible de provocar cáncer») para la categoría 2.
+  \item \textbf{Indicaciones combinadas:} se pueden construir frases combinadas unidas por el signo \textbf{«+»} para expresar varios peligros simultáneos de forma condensada, como la combinación \textit{H300 + H310} («Mortal en caso de ingestión o en contacto con la piel»).
+  \item \textbf{Reglas de precedencia:} para evitar redundancias o duplicaciones innecesarias en las etiquetas, el SGA establece criterios de prioridad entre frases; por ejemplo, si se asigna la indicación H314 («Provoca graves quemaduras en la piel y lesiones oculares»), se omite la indicación H318 («Provoca lesiones oculares graves»).
+  \item \textbf{Criterio para recipientes pequeños:} cuando el espacio en los envases de laboratorio es muy reducido, el SGA autoriza prescindir de los consejos de prudencia (frases P), pero exige mantener las frases H obligatoriamente junto con los pictogramas y la palabra de advertencia.
+\end{itemize}
+
+% =====================================================================
+% TAREA 4 (reemplaza el bloque anterior completo)
+% =====================================================================
+\tarea{4}{Frases P (Consejos de Prudencia) según el SGA}
+
+\begin{resumen}
+  Las frases P (\textit{precautionary statements}) son consejos de prudencia: frases, pictogramas o una combinación de ambos que describen las medidas recomendadas para reducir al mínimo o prevenir los efectos nocivos derivados de la exposición a un producto peligroso, o de su manipulación o almacenamiento inapropiados. Se codifican con la letra P y tres dígitos; el primero indica el tipo de consejo (general, prevención, intervención, almacenamiento o eliminación) y los dos siguientes numeran cada consejo. Su sintaxis incluye barras oblicuas, puntos suspensivos, corchetes y el signo «+».
+\end{resumen}
+
+\subsection*{a) Definición}
+Un consejo de prudencia (o frase P) es una frase, un pictograma o una combinación de ambos que describe las medidas recomendadas que conviene adoptar para reducir al mínimo o prevenir los efectos nocivos derivados de la exposición a un producto peligroso, o por su manipulación o almacenamiento inapropiados.
+
+\subsection*{b) Estructura del código}
+Se asigna una clave alfanumérica compuesta por la letra \textbf{«P»} (\textit{precautionary statement}) seguida de tres dígitos.
+
+\begin{tablaestandar}{cXX}{Significado del primer dígito de las frases P.}
+  \textbf{Primer dígito} & \textbf{Tipo de consejo} & \textbf{Descripción}\\
+  \midrule
+  1 & Carácter general & Dirigidos principalmente a productos para el consumidor, como mantener fuera del alcance de los niños.\\
+  2 & Prevención & Instrucciones para evitar exposiciones, fuentes de ignición o especificar el uso de equipo de protección personal.\\
+  3 & Intervención & Medidas de actuación, respuesta y primeros auxilios en caso de vertido, incendio o exposición accidental.\\
+  4 & Almacenamiento & Condiciones de resguardo seguro, ventilación o control de temperatura.\\
+  5 & Eliminación & Disposición final segura del contenido y su recipiente conforme a reglamentaciones.\\
+\end{tablaestandar}
+
+Los \textbf{dos dígitos siguientes} corresponden a la numeración consecutiva específica asignada a cada consejo.
+
+\textbf{Función del código:} los códigos alfanuméricos sirven únicamente para referencia administrativa; no forman parte del texto del consejo ni deben sustituirlo en la etiqueta.
+
+\subsection*{c) Rasgos específicos y sintaxis de aplicación}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Barra oblicua \texttt{[/]}:} indica que se debe elegir entre las opciones separadas por la barra según corresponda. Por ejemplo, en P280 «Usar guantes/ropa de protección/equipo de protección para los ojos/la cara» se selecciona la combinación adecuada.
+  \item \textbf{Puntos suspensivos \texttt{[\ldots]}:} señalan que se deben detallar condiciones específicas indicadas por el fabricante, el proveedor o la autoridad competente.
+  \item \textbf{Corchetes \texttt{[\ ]}:} indican que el texto encerrado aplica únicamente en circunstancias o condiciones específicas de uso. Por ejemplo, P284 «{[}En caso de ventilación insuficiente,{]} llevar equipo de protección respiratoria».
+  \item \textbf{Combinaciones con el signo «+»:} es posible combinar varios consejos individuales para ahorrar espacio en la etiqueta y facilitar la lectura. Por ejemplo, \textit{P305 + P351 + P338} para el lavado ocular.
+  \item \textbf{Texto explicativo en cursiva:} en las tablas normativas, el texto en cursiva indica condiciones de uso y no está destinado a figurar impreso en la etiqueta.
+\end{itemize}
+% =====================================================================
+% TAREA 5
+% =====================================================================
+\tarea{5}{Número CAS (Chemical Abstracts Service)}
+
+\begin{resumen}
+  El número CAS es el número de registro único que el \textit{Chemical Abstracts Service} asigna a una sustancia química. Funciona como un identificador inequívoco a nivel internacional y permite identificar formalmente la sustancia en la Sección 3 de las Fichas de Datos de Seguridad (FDS) y en las etiquetas, evitando ambigüedades por nombres comerciales, sinonimias o nomenclaturas técnicas (IUPAC).
+\end{resumen}
+
+\subsection*{a) ¿Qué es?}
+Es el número de registro único asignado a una sustancia química por el \textit{Chemical Abstracts Service}.
+
+\subsection*{b) ¿Para qué sirve y para qué se utiliza?}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item Funciona como un \textbf{identificador químico único} e inequívoco a nivel internacional.
+  \item Sirve para identificar formalmente a una sustancia en la Sección 3 (\textit{Composición/información sobre los componentes}) de las Fichas de Datos de Seguridad (FDS) y en etiquetas.
+  \item Se utiliza para evitar confusiones o ambigüedades producidas por la variedad de nombres comerciales, sinonimias o nomenclaturas técnicas (IUPAC) que puede tener una misma sustancia química en diferentes países o regímenes regulatorios.
+\end{itemize}
+
+% =====================================================================
+% TAREA 6
+% =====================================================================
+\tarea{6}{Ficha de Datos de Seguridad (FDS)}
+
+\begin{resumen}
+  Una \textbf{Ficha de Datos de Seguridad (FDS)} es el documento básico del Sistema Globalmente Armonizado (SGA) para la comunicación de peligros químicos en los lugares de trabajo. Su objetivo principal es proporcionar información exhaustiva y estandarizada sobre las propiedades de una sustancia o mezcla, sus peligros (físicos, para la salud humana y para el medio ambiente) y las medidas de protección y respuesta ante emergencias.
+
+  Permite a los empleadores desarrollar programas de protección laboral, formar a los trabajadores y adoptar medidas de conservación ambiental.
+\end{resumen}
+
+\subsection*{a) ¿Qué es y para qué sirve?}
+La FDS es el documento básico del SGA para la comunicación de peligros químicos en los lugares de trabajo. Proporciona información exhaustiva y estandarizada sobre las propiedades de una sustancia o mezcla, sus peligros (físicos, para la salud humana y para el medio ambiente) y las medidas de protección y respuesta ante emergencias.
+
+A partir de ella, los empleadores pueden desarrollar programas de protección laboral, formar a los trabajadores y adoptar medidas de conservación ambiental.
+
+\subsection*{b) Estructura y contenido actual de la FDS (16 secciones)}
+Bajo los lineamientos del SGA, toda FDS debe contener \textbf{16 secciones estandarizadas}, presentadas obligatoriamente en el siguiente orden:
+
+\begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=5pt]
+  \item \textbf{Identificación del producto:} incluye el identificador SGA del producto (coincidente con la etiqueta), sinónimos, usos recomendados, restricciones de uso, datos del proveedor (nombre, dirección, teléfono) y número telefónico de emergencias.
+  \item \textbf{Identificación del peligro o peligros:} presenta la clasificación SGA de la sustancia o mezcla, los elementos del etiquetado (palabras de advertencia, pictogramas, indicaciones de peligro / frases H y consejos de prudencia / frases P) y otros peligros no clasificados.
+  \item \textbf{Composición / información sobre los componentes:} muestra la identidad química, nombre común, sinónimos, número CAS y concentraciones o rangos de concentración de los componentes peligrosos.
+  \item \textbf{Primeros auxilios:} describe las medidas necesarias desglosadas por vía de exposición (inhalación, piel, ojos, ingestión), los síntomas/efectos agudos o retardados y la atención médica inmediata requerida.
+  \item \textbf{Medidas de lucha contra incendios:} detalla los medios de extinción apropiados e inapropiados, los peligros específicos de la sustancia durante la combustión y el equipo de protección para bomberos.
+  \item \textbf{Medidas en caso de vertido accidental:} indica precauciones individuales, equipos de protección, procedimientos de emergencia, precauciones ambientales y métodos de contención y limpieza.
+  \item \textbf{Manipulación y almacenamiento:} establece las prácticas de manipulación segura y las condiciones de almacenamiento seguro, indicando incompatibilidades con otras sustancias.
+  \item \textbf{Controles de exposición / protección personal:} especifica los límites de exposición ocupacional o biológicos (como TLV o STEL), controles de ingeniería y el Equipo de Protección Personal (EPP) adecuado.
+  \item \textbf{Propiedades físicas y químicas:} resume las características del producto, como apariencia, olor, pH, punto de fusión, punto de ebullición, punto de inflamación, presión de vapor, densidad, solubilidad y viscosidad.
+  \item \textbf{Estabilidad y reactividad:} describe la reactividad, estabilidad química, posibilidad de reacciones peligrosas, condiciones a evitar, materiales incompatibles y productos de descomposición peligrosos (fundamental para elaborar matrices de compatibilidad).
+  \item \textbf{Información toxicológica:} ofrece una descripción completa de los efectos para la salud según las vías de entrada (toxicidad aguda, corrosión/irritación, sensibilización, carcinogenicidad, mutagenicidad, etc.) y sus medidas numéricas.
+  \item \textbf{Información ecotoxicológica:} muestra los impactos ambientales en caso de liberación, tales como ecotoxicidad acuática/terrestre, persistencia, degradabilidad, bioacumulación y movilidad en el suelo.
+  \item \textbf{Información relativa a la eliminación de los productos:} orienta sobre la gestión segura y métodos de eliminación de los residuos peligrosos (RESPEL) y de los recipientes contaminados.
+  \item \textbf{Información relativa al transporte:} proporciona datos para el traslado terrestre, marítimo o aéreo, incluyendo el número ONU, la designación oficial de transporte, la clase de peligro y el grupo de embalaje.
+  \item \textbf{Información sobre la reglamentación:} detalla las disposiciones o normas nacionales e internacionales aplicables a la sustancia (como convenios de control químico).
+  \item \textbf{Otras informaciones:} incluye la fecha de elaboración o revisión de la FDS, explicación de abreviaturas, fuentes de consulta y, opcionalmente, la simbología NFPA (siendo la única sección donde el SGA permite su inclusión).
+\end{enumerate}
+
+% =====================================================================
+% TAREA 7
+% =====================================================================
+\tarea{7}{Etiqueta de reactivo de laboratorio: definición y contenido}
+
+\begin{resumen}
+  La etiqueta de reactivo es la herramienta primaria e inmediata de comunicación de peligros en el laboratorio y en el lugar de trabajo: permite identificar el producto y reconocer de manera rápida sus riesgos intrínsecos antes de su utilización \cite{sga}. Según el Capítulo 1.4 del SGA, debe contener siete elementos estandarizados \cite{sga}.
+\end{resumen}
+
+\subsection*{a) Definición}
+Una \textbf{etiqueta de reactivo de laboratorio} es un conjunto de elementos de información escritos, impresos o gráficos relativos a un producto químico peligroso, los cuales se adhieren, imprimen o fijan en el recipiente que contiene la sustancia o en su embalaje exterior \cite{sga}.
+
+Su propósito fundamental es servir como la herramienta primaria e inmediata de comunicación de peligros, permitiendo al usuario identificar el producto y reconocer de manera rápida sus riesgos intrínsecos antes de su utilización \cite{sga}.
+
+\subsection*{b) Contenido obligatorio de la etiqueta según el SGA}
+Según lo establecido en el Capítulo 1.4 del Sistema Globalmente Armonizado, toda etiqueta de un reactivo químico peligroso debe contener los siguientes elementos estandarizados \cite{sga}:
+
+\begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=5pt]
+  \item \textbf{Identificación del producto:} nombre químico o comercial del reactivo (idéntico al que figura en la Ficha de Datos de Seguridad) y la identidad química de los componentes que contribuyen a sus peligros \cite{sga}.
+  \item \textbf{Identificación del proveedor:} nombre, dirección y número telefónico del fabricante, distribuidor o proveedor del producto \cite{sga}.
+  \item \textbf{Palabra de advertencia:} vocablo que indica la gravedad relativa del peligro. Se utiliza \textbf{«Peligro»} para las categorías más graves (generalmente categorías 1 y 2) y \textbf{«Atención»} para las menos graves \cite{sga}.
+  \item \textbf{Pictogramas de peligro:} símbolos gráficos en color negro sobre fondo blanco con un borde rojo en forma de rombo, asignados a las clases y categorías de peligro correspondientes \cite{sga}.
+  \item \textbf{Indicaciones de peligro (frases H):} frases estandarizadas que describen la naturaleza del peligro y, cuando corresponde, su grado de gravedad \cite{sga}.
+  \item \textbf{Consejos de prudencia (frases P):} frases estandarizadas que describen las medidas recomendadas de prevención, intervención/primeros auxilios, almacenamiento y eliminación del producto \cite{sga}.
+  \item \textbf{Información complementaria:} información adicional no armonizada que pueda requerir la autoridad competente o el fabricante (por ejemplo, número ONU, lote o cantidad) \cite{sga}.
+\end{enumerate}
+
+\textbf{Nota sobre recipientes pequeños:} en recipientes pequeños utilizados dentro del laboratorio, el SGA permite simplificar el contenido, exigiendo al menos los pictogramas, la palabra de advertencia y las indicaciones de peligro \cite{sga}.
+
+\subsection*{c) Imagen de una etiqueta SGA}
+\figura[0.95]{etiquetasga.jpg}{Etiqueta de reactivo químico peligroso según el SGA.}
+
+% =====================================================================
+% TAREA 8
+% =====================================================================
+\tarea{8}{Matriz de incompatibilidad química por grupos reactivos (sábana de incompatibilidades)}
+
+\begin{resumen}
+  La matriz de incompatibilidad química basada en la reactividad de grupos funcionales (conocida comúnmente como la «sábana de incompatibilidades») sustituye el esquema tradicional de semáforo (rojo/verde) por un análisis cualitativo y cuantitativo de las reacciones químicas específicas que ocurren al mezclar o almacenar juntas distintas familias de sustancias o residuos peligrosos (RESPEL).
+\end{resumen}
+
+\subsection*{a) Componentes de la matriz:}
+
+\textbf{Clasificación por grupos reactivos (filas y columnas).} La tabla categoriza las sustancias y residuos en \textbf{41 grupos reactivos} según su estructura y comportamiento químico. Algunos ejemplos representativos son:
+
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Grupo 1:} ácidos minerales no oxidantes.
+  \item \textbf{Grupo 2:} ácidos minerales oxidantes (por ejemplo, ácido nítrico).
+  \item \textbf{Grupo 3:} ácidos orgánicos.
+  \item \textbf{Grupo 4:} alcoholes y glicoles.
+  \item \textbf{Grupo 10:} caústicos / bases.
+  \item \textbf{Grupo 11:} cianuros.
+  \item \textbf{Grupo 21:} metales álcalis y alcalinotérreos.
+  \item \textbf{Grupo 30:} peróxidos e hidroperóxidos orgánicos.
+  \item \textbf{Grupo 38:} agentes oxidantes fuertes.
+  \item \textbf{Grupo 39:} agentes reductores fuertes.
+  \item \textbf{Grupo 41:} sustancias reactivas al agua.
+\end{itemize}
+
+\textbf{Códigos de reactividad y consecuencias.} En lugar de marcar simplemente «compatible» o «incompatible», cada celda de intersección contiene códigos en letras que identifican las consecuencias directas o emergencias químicas que se desatarían por contacto accidental:
+
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{H:} generación de calor (\textit{heat generation}).
+  \item \textbf{F:} fuego.
+  \item \textbf{G:} generación de gases inócuos y no inflamables.
+  \item \textbf{GT:} generación de gases tóxicos.
+  \item \textbf{GF:} generación de gases inflamables.
+  \item \textbf{E:} explosión.
+  \item \textbf{P:} polimerización violenta.
+  \item \textbf{S:} solubilización de sustancias tóxicas.
+  \item \textbf{U:} puede ser peligroso pero no hay evidencias (\textit{unstudied/unknown}).
+\end{itemize}
+
+\subsection*{b) Explicación del uso paso a paso}
+Para verificar la compatibilidad de almacenamiento o mezcla entre dos sustancias mediante la sábana, se efectúan los siguientes pasos:
+
+\begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=3pt]
+  \item \textbf{Identificación del grupo reactivo:} se determina el número de grupo reactivo (del 1 al 41) al que pertenece cada sustancia o residuo a evaluar.
+  \item \textbf{Localización del cruce en la matriz:} se ubica la fila correspondiente al grupo de la primera sustancia en el margen izquierdo de la tabla y se avanza horizontalmente hasta intersectar la columna del grupo de la segunda sustancia.
+  \item \textbf{Lectura de consecuencias:} se leen los códigos alfanuméricos presentes en la celda de intersección para prever el riesgo químico específico en un evento accidental.
+\end{enumerate}
+
+\subsection*{c) Ejemplo de aplicación de la fuente}
+\begin{tablaestandar}{lX}{Cianuro (grupo 11) frente a ácido nítrico (grupo 2).}
+  \textbf{Sustancia 1} & Cianuro (grupo reactivo 11).\\
+  \textbf{Sustancia 2} & Ácido nítrico / ácido mineral oxidante (grupo reactivo 2).\\
+  \textbf{Procedimiento} & Se busca la fila del grupo 11 a la izquierda y se avanza hasta cruzar con la columna 2.\\
+  \textbf{Resultado en la celda} & Se obtienen los códigos \textbf{GT} y \textbf{GF}.\\
+  \textbf{Conclusión} & Si el cianuro y el ácido nítrico entran en contacto o se almacenan juntos, se generarán gases tóxicos (GT) y gases inflamables (GF) en caso de emergencia.\\
+\end{tablaestandar}
+
+\subsection*{d) Anexo: pendón de incompatibilidad}
+A continuación se adjunta la sábana de incompatibilidades de referencia.
+
+\newgeometry{margin=0cm}
+\phantomsection
+\addcontentsline{toc}{section}{Anexo: Pendón de incompatibilidad}
+\thispagestyle{empty}
+\noindent\makebox[\textwidth][c]{\includegraphics[angle=90,width=\textwidth,height=\textheight,keepaspectratio]{Pendon-Incompatibilidad-final.pdf}}
+\restoregeometry
+
+% =====================================================================
+% TAREA 9
+% =====================================================================
+{\let\clearpage\relax \tarea{9}{Tablas de clasificación de sustancias peligrosas según el SGA}}
+
+\begin{resumen}
+  A continuación se presentan y explican las 8 tablas de clasificación de sustancias peligrosas desarrolladas según los criterios técnicos del Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (SGA), estructuradas en formato de tabla para su inclusión en este documento.
+\end{resumen}
+
+\subsection*{a) Gases peligrosos}
+El SGA clasifica los gases peligrosos considerando sus propiedades físicas (inflamabilidad, propiedades comburentes y estado de envasado a presión), así como su toxicidad aguda por inhalación. Los gases a presión se subdividen en cuatro grupos según su estado físico en el recipiente (comprimidos, licuados, licuados refrigerados y disueltos). Por su parte, los gases químicamente inestables son aquellos gases inflamables capaces de explotar incluso en ausencia de aire.
+
+\begingroup\small
+\begin{longtable}{@{}p{2.5cm}p{2.0cm}p{4.8cm}p{3.6cm}p{1.6cm}@{}}
+\caption{Clasificación de gases peligrosos según el SGA.}\\[2pt]
+\toprule
+  \textbf{Clase de peligro} & \textbf{Categoría / subgrupo} & \textbf{Criterios técnicos de clasificación} & \textbf{Indicación de peligro} & \textbf{Palabra de advertencia}\\
+  \midrule
+\endhead
+  Gases inflamables & Categoría 1 & Mezcla inflamable al 13\,\% o menos en volumen con el aire, o rango de inflamabilidad $\ge 12$\,\% & Gas extremadamente inflamable (H220) & Peligro\\
+  Gases inflamables & Categoría 2 & Gas o mezcla con rango de inflamabilidad con el aire distinto de la Categoría 1 & Gas inflamable (H221) & Atención\\
+  Gases químicamente inestables & Categoría A & Gas inflamable inestable a $20\,^\circ\mathrm{C}$ y $101{,}3\,\mathrm{kPa}$ & Puede explotar incluso en ausencia de aire (H230) & Sin palabra adicional\\
+  Gases químicamente inestables & Categoría B & Gas inflamable inestable a $T>20\,^\circ\mathrm{C}$ o $P>101{,}3\,\mathrm{kPa}$ & Puede explotar incluso en ausencia de aire, a presión y/o temperatura elevadas (H231) & Sin palabra adicional\\
+  Gases comburentes & Categoría 1 & Gas que, generalmente liberando oxígeno, provoca o facilita la combustión de otras sustancias más que el aire & Puede provocar o agravar un incendio; comburente (H270) & Peligro\\
+  Gases a presión & Comprimido / licuado / disuelto & Gas envasado a presión que permanece gaseoso a $-50\,^\circ\mathrm{C}$, parcialmente líquido o disuelto & Contiene gas a presión; puede explotar si se calienta (H280) & Atención\\
+  Gases a presión & Licuado refrigerado & Gas hecho líquido parcialmente a causa de su baja temperatura & Contiene gas refrigerado; puede provocar quemaduras o lesiones criogénicas (H281) & Atención\\
+  Toxicidad aguda (gas) & Categorías 1, 2, 3 & Concentración letal $CL_{50}\le 2500\,\mathrm{ppmV}$ (exposición de 4 h) & Mortal (H330) / tóxico (H331) si se inhala & Peligro\\
+  Toxicidad aguda (gas) & Categoría 4 & $2500 < CL_{50}\le 20000\,\mathrm{ppmV}$ & Nocivo si se inhala (H332) & Atención\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{b) Sustancias explosivas}
+Una sustancia o mezcla explosiva es una sustancia sólida o líquida que, por reacción química, puede desprender gases a una temperatura, presión y velocidad tales que causen daños en torno a ella. El SGA divide los explosivos en explosivos inestables (térmicamente inestables o demasiado sensibles) y seis divisiones de riesgo (1.1 a 1.6) en función del tipo de explosión en masa, proyección, onda expansiva o radiación térmica.
+
+\begingroup\small
+\begin{longtable}{@{}p{2.8cm}p{4.7cm}p{5.6cm}p{1.8cm}@{}}
+\caption{Clasificación de sustancias explosivas según el SGA.}\\[2pt]
+\toprule
+  \textbf{División / categoría} & \textbf{Riesgo principal / criterio} & \textbf{Indicación de peligro} & \textbf{Palabra de advertencia}\\
+  \midrule
+\endhead
+  Explosivos inestables & Térmicamente inestables o demasiado sensibles para su manipulación y transporte & Explosivo inestable (H200) & Peligro\\
+  División 1.1 & Peligro de explosión en masa (afecta de forma instantánea a toda la masa) & Explosivo; peligro de explosión en masa (H201) & Peligro\\
+  División 1.2 & Peligro de proyección sin peligro de explosión en masa & Explosivo; grave peligro de proyección (H202) & Peligro\\
+  División 1.3 & Peligro de incendio con ligero peligro de onda expansiva o proyección & Explosivo; peligro de incendio, de onda expansiva o de proyección (H203) & Peligro\\
+  División 1.4 & Pequeño peligro en caso de ignición o cebado; efectos limitados al bulto & Peligro de incendio o de proyección (H204) & Atención\\
+  División 1.5 & Sustancias muy insensibles con peligro de explosión en masa & Peligro de explosión en masa en caso de incendio (H205) & Peligro\\
+  División 1.6 & Objetos extremadamente insensibles sin peligro de explosión en masa & Sin indicación de peligro & Sin palabra de advertencia\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{c) Sustancias inflamables}
+Las sustancias inflamables comprenden líquidos, sólidos, aerosoles, productos pirofóricos (que se inflaman en contacto con el aire en menos de 5 minutos), sustancias que experimentan calentamiento espontáneo y compuestos que reaccionan con el agua liberando gases inflamables. La clasificación de líquidos se fundamenta en su punto de inflamación y punto inicial de ebullición.
+
+\begingroup\small
+\begin{longtable}{@{}p{2.5cm}p{2.0cm}p{4.8cm}p{3.6cm}p{1.6cm}@{}}
+\caption{Clasificación de sustancias inflamables según el SGA.}\\[2pt]
+\toprule
+  \textbf{Clase de peligro} & \textbf{Categoría} & \textbf{Criterios de clasificación} & \textbf{Indicación de peligro} & \textbf{Palabra de advertencia}\\
+  \midrule
+\endhead
+  Líquidos inflamables & Categoría 1 & Punto de inflamación $<23\,^\circ\mathrm{C}$ y ebullición inicial $\le 35\,^\circ\mathrm{C}$ & Líquido y vapores extremadamente inflamables (H224) & Peligro\\
+  Líquidos inflamables & Categoría 2 & Punto de inflamación $<23\,^\circ\mathrm{C}$ y ebullición inicial $>35\,^\circ\mathrm{C}$ & Líquido y vapores muy inflamables (H225) & Peligro\\
+  Líquidos inflamables & Categoría 3 & Punto de inflamación $\ge 23\,^\circ\mathrm{C}$ y $\le 60\,^\circ\mathrm{C}$ & Líquido y vapores inflamables (H226) & Atención\\
+  Líquidos inflamables & Categoría 4 & Punto de inflamación $>60\,^\circ\mathrm{C}$ y $\le 93\,^\circ\mathrm{C}$ & Líquido combustible (H227) & Atención\\
+  Sólidos inflamables & Categoría 1 & Tiempo de combustión $<45\,\mathrm{s}$ o velocidad $>2{,}2\,\mathrm{mm/s}$ (polvos metálicos $\le 5\,\mathrm{min}$) & Sólido inflamable (H228) & Peligro\\
+  Sólidos inflamables & Categoría 2 & Tiempo de combustión $<45\,\mathrm{s}$ y la zona humedecida detiene la llama al menos $4\,\mathrm{min}$ & Sólido inflamable (H228) & Atención\\
+  Aerosoles & Categorías 1, 2 & Contienen componentes inflamables, evaluados por calor de combustión y pruebas de llama & Aerosol extremadamente inflamable (H222) / inflamable (H223) & Peligro / Atención\\
+  Líquidos y sólidos pirofóricos & Categoría 1 & Se inflaman en menos de $5\,\mathrm{min}$ al entrar en contacto con el aire & Se inflama espontáneamente en contacto con el aire (H250) & Peligro\\
+  Sustancias reactivas al agua & Categorías 1, 2, 3 & Reaccionan con agua desprendiendo gas inflamable a razón de $\ge 1$ a $\ge 10\,\mathrm{L/(kg\,min)}$ & En contacto con el agua desprende gases inflamables (H260/H261) & Peligro / Atención\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{d) Sustancias tóxicas}
+La toxicidad abarca los efectos adversos producidos por exposición aguda (dosis única o múltiples en 24 horas por vía oral, cutánea o inhalatoria) en sus categorías más graves (1, 2 y 3), así como la toxicidad específica de órganos diana (STOT) tras exposición única o repetida que causa alteraciones funcionales o morfológicas severas en órganos específicos.
+
+\begingroup\small
+\begin{longtable}{@{}p{2.5cm}p{2.0cm}p{4.8cm}p{3.6cm}p{1.6cm}@{}}
+\caption{Clasificación de sustancias tóxicas según el SGA.}\\[2pt]
+\toprule
+  \textbf{Clase de peligro} & \textbf{Categoría} & \textbf{Criterios cuantitativos} & \textbf{Indicación de peligro} & \textbf{Palabra de advertencia}\\
+  \midrule
+\endhead
+  Toxicidad aguda (oral) & Categorías 1, 2 & $DL_{50}\le 50\,\mathrm{mg/kg}$ de peso corporal & Mortal en caso de ingestión (H300) & Peligro\\
+  Toxicidad aguda (oral) & Categoría 3 & $50 < DL_{50}\le 300\,\mathrm{mg/kg}$ de peso corporal & Tóxico en caso de ingestión (H301) & Peligro\\
+  Toxicidad aguda (cutánea) & Categorías 1, 2 & $DL_{50}\le 200\,\mathrm{mg/kg}$ de peso corporal & Mortal en contacto con la piel (H310) & Peligro\\
+  Toxicidad aguda (cutánea) & Categoría 3 & $200 < DL_{50}\le 1000\,\mathrm{mg/kg}$ de peso corporal & Tóxico en contacto con la piel (H311) & Peligro\\
+  Toxicidad aguda (inhalación de vapores) & Categorías 1, 2, 3 & $CL_{50}\le 10{,}0\,\mathrm{mg/L}$ (exposición de 4 h) & Mortal (H330) / tóxico (H331) si se inhala & Peligro\\
+  STOT (exposición única) & Categoría 1 & Daños constantes e identificables en órganos o tejidos por exposición única & Provoca daños en los órganos (H370) & Peligro\\
+  STOT (exposiciones repetidas) & Categoría 1 & Daños graves e identificables en órganos por exposiciones prolongadas o repetidas & Provoca daños en los órganos tras exposiciones prolongadas o repetidas (H372) & Peligro\\
+  STOT (exposiciones repetidas) & Categoría 2 & Daños en órganos según estudios en animales o humanos considerados de menor gravedad & Puede provocar daños en los órganos tras exposiciones prolongadas o repetidas (H373) & Atención\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{e) Sustancias teratogénicas (toxicidad para la reproducción y el desarrollo)}
+En la estructura del SGA, los efectos teratogénicos (malformaciones estructurales y anomalías en el desarrollo del embrión o feto) se clasifican dentro de la clase de toxicidad para la reproducción (Capítulo 3.7). Esta clase evalúa las interferencias en el desarrollo prenatal y postnatal inducidas por la exposición de los padres antes de la concepción o durante el embarazo. Se complementa con las evaluaciones de mutagenicidad en células germinales y carcinogenicidad.
+
+\begingroup\small
+\begin{longtable}{@{}p{2.8cm}p{4.7cm}p{5.6cm}p{1.8cm}@{}}
+\caption{Clasificación de sustancias teratogénicas según el SGA.}\\[2pt]
+\toprule
+  \textbf{Categoría de peligro} & \textbf{Criterios y evidencia científica} & \textbf{Indicación de peligro} & \textbf{Palabra de advertencia}\\
+  \midrule
+\endhead
+  Categoría 1A & Datos positivos de estudios epidemiológicos en seres humanos que demuestran efectos en el desarrollo o teratogenia & Puede perjudicar la fertilidad o dañar al feto (H360) & Peligro\\
+  Categoría 1B & Datos positivos procedentes de estudios bien hechos en animales que hacen suponer firmemente que interfiere en el desarrollo humano & Puede perjudicar la fertilidad o dañar al feto (H360) & Peligro\\
+  Categoría 2 & Datos procedentes de seres humanos o animales que suscitan sospechas sobre la toxicidad para el desarrollo, pero la evidencia no es concluyente & Susceptible de perjudicar la fertilidad o dañar al feto (H361) & Atención\\
+  Categoría adicional (lactancia) & Evidencia de absorción y transmisión de la sustancia a través de la leche materna que cause efectos nocivos en lactantes & Puede ser nocivo para los lactantes (H362) & Sin palabra de advertencia\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{f) Sustancias radiactivas (estatus en el marco armonizado)}
+Las materias y sustancias radiactivas no poseen una clase de peligro propia dentro del SGA, ya que las radiaciones ionizantes se rigen bajo el marco del Organismo Internacional de Energía Atómica (OIEA) y la Clase 7 del Reglamento Modelo para el Transporte de Mercancías Peligrosas de las Naciones Unidas.
+
+\begingroup\small
+\begin{longtable}{@{}p{3.2cm}p{3.0cm}p{3.0cm}p{5.0cm}@{}}
+\caption{Estatus regulatorio de las sustancias radiactivas.}\\[2pt]
+\toprule
+  \textbf{Marco regulatorio} & \textbf{Clasificación / clase} & \textbf{Autoridad competente / ámbito} & \textbf{Elementos de comunicación}\\
+  \midrule
+\endhead
+  Reglamentación de transporte (ONU / OIEA) & Clase 7: materiales radiactivos & Organismo Internacional de Energía Atómica (OIEA) & Etiquetas especiales de trébol radiactivo (categorías I-blanca, II/III-amarilla)\\
+  SGA (Naciones Unidas) & No incluida como peligro químico intrínseco & SCESGA-ONU & Se excluye del etiquetado SGA convencional; aplica normativa nuclear específica\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{g) Sustancias nocivas}
+En la nomenclatura del SGA, el término «nocivo» designa aquellas categorías de peligro de gravedad intermedia o moderada (por ejemplo, Categoría 4 en toxicidad aguda oral, cutánea o inhalatoria, Categoría 2 en peligro por aspiración o Categorías 3 en peligros para el medio ambiente acuático).
+
+\begingroup\small
+\begin{longtable}{@{}p{2.5cm}p{2.0cm}p{4.8cm}p{3.6cm}p{1.6cm}@{}}
+\caption{Clasificación de sustancias nocivas según el SGA.}\\[2pt]
+\toprule
+  \textbf{Clase de peligro} & \textbf{Categoría} & \textbf{Criterios cuantitativos del SGA} & \textbf{Indicación de peligro} & \textbf{Palabra de advertencia}\\
+  \midrule
+\endhead
+  Toxicidad aguda (oral) & Categoría 4 & $300 < DL_{50}\le 2000\,\mathrm{mg/kg}$ de peso corporal & Nocivo en caso de ingestión (H302) & Atención\\
+  Toxicidad aguda (cutánea) & Categoría 4 & $1000 < DL_{50}\le 2000\,\mathrm{mg/kg}$ de peso corporal & Nocivo en contacto con la piel (H312) & Atención\\
+  Toxicidad aguda (inhalación) & Categoría 4 & $2500 < CL_{50}\le 20000\,\mathrm{ppmV}$ (gases) o $1{,}0 < CL_{50}\le 5{,}0\,\mathrm{mg/L}$ (polvos o nieblas) & Nocivo si se inhala (H332) & Atención\\
+  Peligro por aspiración & Categoría 2 & Hidrocarburos con viscosidad cinemática a $40\,^\circ\mathrm{C}$ $\le 14\,\mathrm{mm^2/s}$ & Puede ser nocivo en caso de ingestión y penetración en las vías respiratorias (H305) & Atención\\
+  Peligro para el medio ambiente acuático & Agudo 3 / Crónico 3 & $10 < C(E)L_{50}\le 100\,\mathrm{mg/L}$ en peces, crustáceos o algas & Nocivo para los organismos acuáticos (con efectos nocivos duraderos) (H402/H412) & Sin palabra de advertencia\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection*{h) Sustancias corrosivas}
+Las sustancias corrosivas comprenden aquellas que atacan destructivamente los materiales metálicos (corrosivos para los metales), así como aquellas que provocan la destrucción irreversible del tejido cutáneo (necrosis visible desde la epidermis hasta la dermis) o lesiones oculares graves e irreversibles no recuperables en 21 días.
+
+\begingroup\small
+\begin{longtable}{@{}p{2.5cm}p{2.0cm}p{4.8cm}p{3.6cm}p{1.6cm}@{}}
+\caption{Clasificación de sustancias corrosivas según el SGA.}\\[2pt]
+\toprule
+  \textbf{Clase de peligro} & \textbf{Categoría / subcategoría} & \textbf{Criterios de corrosividad} & \textbf{Indicación de peligro} & \textbf{Palabra de advertencia}\\
+  \midrule
+\endhead
+  Corrosivo para metales & Categoría 1 & Velocidad de corrosión en superficies de acero o aluminio $>6{,}25\,\mathrm{mm}$/año a $55\,^\circ\mathrm{C}$ & Puede ser corrosivo para los metales (H290) & Atención\\
+  Corrosión cutánea & Subcategoría 1A & Necrosis tisular visible tras exposición $\le 3\,\mathrm{min}$ (período de observación $\le 1\,\mathrm{h}$) & Provoca graves quemaduras en la piel y lesiones oculares (H314) & Peligro\\
+  Corrosión cutánea & Subcategoría 1B & Necrosis tisular visible tras exposición $>3\,\mathrm{min}$ y $\le 1\,\mathrm{h}$ (observación $\le 14$ días) & Provoca graves quemaduras en la piel y lesiones oculares (H314) & Peligro\\
+  Corrosión cutánea & Subcategoría 1C & Necrosis tisular visible tras exposición $>1\,\mathrm{h}$ y $\le 4\,\mathrm{h}$ (observación $\le 14$ días) & Provoca graves quemaduras en la piel y lesiones oculares (H314) & Peligro\\
+  Lesiones oculares graves & Categoría 1 & Lesiones en tejido ocular u opacidad corneal no reversible en 21 días (o $pH\le 2$ o $\ge 11{,}5$) & Provoca lesiones oculares graves (H318) & Peligro\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+% =====================================================================
+% TAREA 10
+% =====================================================================
+\tarea{10}{Gestión integral de residuos (OGA - UNAL y marco reglamentario)}
+
+\begin{resumen}
+  La gestión integral de residuos en la Universidad Nacional de Colombia, Sede Bogotá, comprende la definición, clasificación, desactivación, almacenamiento, transporte y disposición final de los residuos generados en laboratorios y campus, con especial atención a los residuos peligrosos (RESPEL) y a los lineamientos de la Oficina de Gestión Ambiental (OGA).
+\end{resumen}
+
+\subsection*{10.1 Definición de residuos}
+Un \textbf{residuo} o desecho es cualquier objeto, sustancia, elemento o producto en estado sólido, semisólido, líquido o gaseoso (contenido en recipientes o depósitos), cuyo generador desprende, descarta, rechaza o entrega, y que es susceptible de aprovechamiento o requiere tratamiento y disposición final.
+
+Un \textbf{Residuo Peligroso (RESPEL)} es aquel que, por sus características intrínsecas corrosivas, reactivas, explosivas, tóxicas, inflamables, infecciosas o radiactivas (CRETIB / CRERTI), puede causar riesgo o daño a la salud humana y al medio ambiente \cite{sga}.
+
+\subsection*{10.2 Clasificación de los residuos}
+De acuerdo con las directrices de la Oficina de Gestión Ambiental (OGA) de la Universidad Nacional de Colombia, Sede Bogotá, los residuos se dividen en:
+
+\textbf{a) Residuos no peligrosos}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Aprovechables (reciclables):} papel, cartón, plástico, vidrio, metales y tetra pak limpios y secos (depositados en canecas o bolsas blancas).
+  \item \textbf{Orgánicos aprovechables:} restos de comida, residuos de jardinería y corte de césped (depositados en canecas o bolsas verdes).
+  \item \textbf{No aprovechables (ordinarios e inertes):} papel higiénico, servilletas usadas, empaques sucios o contaminados con comida y barrido del piso (depositados en canecas o bolsas negras).
+\end{itemize}
+
+\textbf{b) Residuos peligrosos (RESPEL) en laboratorios y campus}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Químicos:} reactivos vencidos, fuera de especificación, soluciones de desecho (ácidos, bases, solventes orgánicos), metales pesados y envases o materiales impregnados con químicos.
+  \item \textbf{Infecciosos o de riesgo biológico:} residuos biosanitarios (materiales contaminados con fluidos o microorganismos), anatomopatológicos, animales de laboratorio y cortopunzantes (guardados en canecas o bolsas rojas y guardianes rígidos).
+  \item \textbf{Radiactivos:} fuentes abiertas o cerradas utilizadas en investigación o docencia.
+  \item \textbf{Especiales / RAEE:} residuos de aparatos eléctricos y electrónicos (computadores, luminarias, pilas y baterías).
+\end{itemize}
+
+\subsection*{10.3 Desactivación y tratamiento previo}
+La desactivación consiste en la aplicación de procesos físicos, químicos o biológicos a los residuos en la fuente de generación para neutralizar o anular sus características de peligrosidad antes de su almacenamiento o entrega al gestor final.
+
+\textbf{a) Desactivación de residuos químicos}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Neutralización:} ajuste controlado de pH en soluciones ácidas o básicas.
+  \item \textbf{Precipitación química:} inmovilización de metales pesados en solución.
+  \item \textbf{Oxidación / reducción:} conversión de reactivos inestables en formas más estables y menos tóxicas.
+\end{itemize}
+
+\textbf{b) Desactivación de residuos biológicos}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Autoclavado:} esterilización por calor húmedo a alta presión.
+  \item \textbf{Inactivación química:} empleo de desinfectantes de alto nivel (como hipoclorito de sodio o glutaraldehído) en concentraciones y tiempos de contacto normados.
+\end{itemize}
+
+\subsection*{10.4 Almacenamiento}
+El almacenamiento de residuos peligrosos exige condiciones estrictas de seguridad tanto en los laboratorios (acopio temporal) como en el Centro de Acopio Central de la OGA.
+
+\textbf{a) Rotulado e identificación.} Todo recipiente debe estar etiquetado indicando el nombre del residuo, su código de peligrosidad SGA, fecha de generación y área de origen \cite{sga}.
+
+\textbf{b) Incompatibilidad química.} Se debe aplicar la matriz de compatibilidad para evitar almacenar juntos reactivos incompatibles (por ejemplo, ácidos con bases, oxidantes con inflamables o cianuros con ácidos).
+
+\textbf{c) Infraestructura y recipientes}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item Recipientes herméticos, de material químicamente compatible (por ejemplo, PEAD).
+  \item Bandejas de contención secundaria para evitar la dispersión por derrames.
+  \item Ámbitos ventilados, con acceso restringido, señalización de seguridad, extintores y kits para atención de derrames.
+\end{itemize}
+
+\subsection*{10.5 Transporte}
+\textbf{a) Transporte interno (dentro de la sede o campus).} Realizado mediante rutas y horarios preestablecidos para minimizar el contacto con la comunidad universitaria. Se utilizan coches recolectores cerrados, lavables, antiderrames y debidamente señalizados.
+
+\textbf{b) Transporte externo (fuera de la universidad).} Efectuado exclusivamente por empresas gestoras externas con licencia ambiental expedida por la autoridad competente. Los vehículos deben cumplir con la reglamentación sobre transporte de mercancías peligrosas (placas de identificación ONU, rótulos de peligro y manifiestos de carga).
+
+\subsection*{10.6 Eliminación y disposición final}
+La eliminación final se lleva a cabo según la naturaleza del residuo a través de gestores ambientales autorizados:
+
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textbf{Incineración controlada:} tratamiento térmico a altas temperaturas con lavado de gases para residuos patológicos, medicamentos y solventes orgánicos.
+  \item \textbf{Celdas o rellenos de seguridad:} disposición final de lodos químicos estabilizados y residuos inorgánicos no incinerables.
+  \item \textbf{Co-procesamiento:} aprovechamiento energético de aceites y disolventes en hornos industriales (por ejemplo, cementeras).
+  \item \textbf{Certificación y trazabilidad:} la OGA recibe de los gestores los certificados de destrucción o disposición final, garantizando la trazabilidad legal del residuo.
+\end{itemize}
+
+% ---------- Referencias ----------
+\clearpage
+\begin{thebibliography}{9}
+
+  \bibitem{sga} Naciones Unidas, Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (SGA), 4ª ed. rev., Doc. ST/SG/AC.10/30/Rev.4, Nueva York y Ginebra: Naciones Unidas, 2011
+  \bibitem{oga} Oficina de Gestión Ambiental, Universidad Nacional de Colombia, Sede Bogotá. \textit{Sustancias químicas}. \url{https://ogabogota.unal.edu.co/sustancias-quimicas}
+  \bibitem{merck} Merck. \textit{Cartilla de seguridad en el laboratorio}.
+  \bibitem{icontec} ICONTEC. \textit{Norma técnica colombiana sobre señalización}.
+\end{thebibliography}
+
+\end{document}

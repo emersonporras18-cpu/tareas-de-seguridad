@@ -1,0 +1,12 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{Tarea 1. Compromiso: seguridad y comportamiento en el laboratorio}{2}{section*.1}%
+\contentsline {section}{Tarea 2. Clasificación de sustancias químicas}{3}{table.caption.6}%
+\contentsline {section}{Tarea 3. Frases H (Indicaciones de Peligro): rasgos específicos según el SGA}{4}{section*.7}%
+\contentsline {section}{Tarea 4. Frases P (Consejos de Prudencia) según el SGA}{6}{section*.11}%
+\contentsline {section}{Tarea 5. Número CAS (Chemical Abstracts Service)}{8}{section*.15}%
+\contentsline {section}{Tarea 6. Ficha de Datos de Seguridad (FDS)}{9}{section*.17}%
+\contentsline {section}{Tarea 7. Etiqueta de reactivo de laboratorio: definición y contenido}{11}{Item.18}%
+\contentsline {section}{Tarea 8. Matriz de incompatibilidad química por grupos reactivos (sábana de incompatibilidades)}{13}{figure.caption.23}%
+\contentsline {section}{Anexo: Pendón de incompatibilidad}{15}{section*.29}%
+\contentsline {section}{Tarea 9. Tablas de clasificación de sustancias peligrosas según el SGA}{16}{section*.29}%
+\contentsline {section}{Tarea 10. Gestión integral de residuos (OGA - UNAL y marco reglamentario)}{22}{table.12}%
