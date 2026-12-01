@@ -21,6 +21,7 @@
 \usepackage{environ}
 \usepackage{array}
 \usepackage{enumitem}
+\usepackage{needspace}
 \usepackage{fancyhdr}
 \usepackage{caption}
 \usepackage{amsmath}
@@ -32,7 +33,7 @@
 \newcommand{\codigo}{1000327754}
 \newcommand{\curso}{Laboratorio de Química Orgánica I}
 \newcommand{\grupo}{Grupo 2}
-\newcommand{\docente}{Luz Mary Salazar}
+\newcommand{\docente}{Luz Mary Salazar Pulido}
 \newcommand{\universidad}{Universidad Nacional de Colombia}
 \newcommand{\fecha}{\today}
 
@@ -56,18 +57,15 @@
 
 % ---------- Macros ----------
 
-% Inicia una tarea en página nueva: \tarea{número}{título}
+% Inicia una tarea, conservando el título junto con su contenido: \tarea{número}{título}
 \newcommand{\tarea}[2]{%
-\clearpage
+  \par\addvspace{1.2em}%
+  \needspace{6\baselineskip}%
   \begin{tcolorbox}[colback=azul!8,colframe=azul,boxrule=0.8pt,arc=2pt]
     {\large\bfseries Tarea #1}\\[2pt]{\Large\bfseries #2}
   \end{tcolorbox}
   \addcontentsline{toc}{section}{Tarea #1. #2}
 }
-
-% Resumen escrito previo a cada tarea (vale 0,25)
-\newtcolorbox{resumen}{colback=gris,colframe=azul!60,boxrule=0.5pt,arc=2pt,
-  title={Resumen previo},fonttitle=\bfseries\small}
 
 % Imagen con marcador si el archivo aún no existe:
 % \figura[ancho relativo]{archivo}{leyenda}
@@ -123,20 +121,16 @@
 \end{titlepage}
 
 \tableofcontents
+\clearpage
 
 % =====================================================================
 % TAREA 1
 % =====================================================================
 \tarea{1}{¿Qué hacer en caso de accidentes?}
 
-\begin{resumen}
-  Ante cualquier incidente en el laboratorio, lo primero es suspender la práctica y dar aviso al docente o al responsable. Después se actúa según el evento —derrame, salpicadura, quemadura, herida o fuego— siguiendo los protocolos y usando los recursos de emergencia disponibles.
-\end{resumen}
-
 \subsection*{a) ¿Qué hacer en caso de accidentes?}
-\textit{([1], págs. 30--37)}
 
-Lo primero ante un accidente es interrumpir la actividad y comunicar la situación al profesor, al supervisor o al encargado del laboratorio. Si se derrama un producto químico, hay que mantenerse alejado del líquido, delimitar la zona y elegir el absorbente o neutralizante adecuado según la naturaleza del reactivo. También conviene airear el espacio y retirar el derrame conforme a las indicaciones de seguridad del producto.
+Lo primero ante un accidente es interrumpir la actividad y comunicar la situación al profesor, al supervisor o al encargado del laboratorio. Si se derrama un producto químico, hay que mantenerse alejado del líquido, delimitar la zona y elegir el absorbente o neutralizante adecuado según la naturaleza del reactivo. También conviene airear el espacio y retirar el derrame conforme a las indicaciones de seguridad del producto \cite{valencia}.
 
 Cuando el químico toca la piel, la zona debe enjuagarse con agua abundante por un mínimo de 15 minutos y hay que quitar la ropa o los accesorios impregnados. Si salpica los ojos, se acude de inmediato al lavaojos o a la ducha de emergencia y se mantienen los párpados abiertos mientras dura el lavado.
 
@@ -145,7 +139,7 @@ Las quemaduras, ya sean térmicas o químicas, se enfrían con agua corriente du
 Frente a un incendio, se conserva la calma, se cortan las fuentes de gas o electricidad si la maniobra es segura y se ataca el fuego con el extintor apropiado o con una manta ignífuga. Si la ropa de alguien se prende, esa persona debe rodar por el piso o envolverse con una manta para apagar las llamas.
 
 \subsection*{b) Pera para pipetear}
-Dibuje una pera de pipeteo y describa su forma de uso. [2]
+Dibuje una pera de pipeteo y describa su forma de uso \cite{instrumentalia}.
 
 \figura[0.45]{imagenes/pera_pipeteo.png}{Pera de succión para pipetear.}
 
@@ -156,12 +150,12 @@ Con la válvula A (aire) se vacía la pera: se oprime el bulbo y se mantiene com
 Después se saca la pipeta del recipiente y se deja caer el excedente oprimiendo con cuidado la válvula E (expulsar), hasta que el menisco coincida con la marca de medición.
 
 \subsection*{c) Doblado del papel de filtro}
-Represente gráficamente, paso a paso, el doblez de un papel de filtro para una filtración rápida. [3]
+Represente gráficamente, paso a paso, el doblez de un papel de filtro para una filtración rápida \cite{fiquiciencia}.
 
 \figura[0.55]{imagenes/doblado_papel_filtro.png}{Doblado del papel de filtro para filtrado rápido.}
 
 \subsection*{d) Tipos de extintores y uso en el laboratorio}
-Clases de extintores y su aplicación en el laboratorio. [4]
+Clases de extintores y su aplicación en el laboratorio \cite{avilext}.
 
 \figura[0.65]{imagenes/extintores.png}{Tipos de extintores y su uso en el laboratorio.}
 \textit{Imagen tomada de: Extintores Avilext. (s.f.). Productos.}
@@ -186,18 +180,14 @@ Clases de extintores y su aplicación en el laboratorio. [4]
 % =====================================================================
 \tarea{2}{Clasificación de sustancias químicas}
 
-\begin{resumen}
-  La clasificación de sustancias químicas permite reconocer sus riesgos antes de usarlas. El SGA asigna pictogramas según la peligrosidad; a esto se suman la clasificación de la ONU, los grupos de almacenamiento de la Directiva Europea y el diamante de fuego NFPA.
-\end{resumen}
-
 \subsection*{a) Sistema Globalmente Armonizado (SGA)}
-De acuerdo con su peligrosidad, consulte el Sistema Globalmente Armonizado y la asignación de pictogramas a los reactivos. [1]
+De acuerdo con su peligrosidad, consulte el Sistema Globalmente Armonizado y la asignación de pictogramas a los reactivos \cite{sanchez}.
 
 \figura[0.55]{imagenes/tarea2_sga_pictogramas.png}{Pictogramas del Sistema Globalmente Armonizado (SGA).}
 \textit{Imagen tomada de: Sánchez Montalvo, J. (2023). ¿Qué es la NOM-018-STPS-2015? ISQUISA.}
 
 \subsection*{b) Pictogramas según las Naciones Unidas (ONU)}
-Con base en la clasificación de las Naciones Unidas (ONU), presente los pictogramas y explique al menos dos de ellos. [2]
+Con base en la clasificación de las Naciones Unidas (ONU), presente los pictogramas y explique al menos dos de ellos \cite{instituto-seguridad}.
 
 \figura[0.55]{imagenes/tarea2_onu_pictogramas.png}{Clasificación de sustancias químicas según la ONU.}
 \textit{Imagen tomada de: Instituto de Seguridad. (2024). Clasificación de sustancias químicas según la ONU: clave para un trabajo seguro.}
@@ -207,13 +197,13 @@ Con base en la clasificación de las Naciones Unidas (ONU), presente los pictogr
 \textbf{Sustancias corrosivas (Clase 8):} la imagen muestra dos tubos que vierten líquido sobre una mano y una placa metálica. Advierte sobre quemaduras en la piel, daño ocular y corrosión de metales. Ácidos fuertes y bases concentradas son casos frecuentes; su manipulación exige guantes, gafas y bata.
 
 \subsection*{c) Directiva Europea: almacenamiento de productos químicos}
-Revise la Directiva Europea sobre almacenamiento de productos químicos en laboratorios o bodegas y presente sus ocho grupos. [3]
+Revise la Directiva Europea sobre almacenamiento de productos químicos en laboratorios o bodegas y presente sus ocho grupos \cite{valencia}.
 
 \figura[0.60]{imagenes/tarea2_directiva_europea.png}{Almacenamiento de productos químicos según la Directiva Europea (8 grupos).}
 \textit{Imagen tomada de: Universitat de València. (s.f.). Cuídate en el laboratorio y protege el medio ambiente.}
 
 \subsection*{d) Norma NFPA 704: diamante de fuego}
-Según la norma NFPA 704, defina la sigla y explique el diamante de fuego. [4]
+Según la norma NFPA 704, defina la sigla y explique el diamante de fuego \cite{codigo-color}.
 
 \figura[0.45]{imagenes/tarea2_nfpa_704.png}{Rombo NFPA 704 (diamante de fuego).}
 \textit{Imagen tomada de: Código de Color. (s.f.). Rombo NFPA 704.}
@@ -223,12 +213,8 @@ Según la norma NFPA 704, defina la sigla y explique el diamante de fuego. [4]
 % =====================================================================
 \tarea{3}{Frases H (Indicaciones de Peligro): rasgos específicos según el SGA}
 
-\begin{resumen}
-  Una indicación de peligro (frase H) es una declaración asignada a una clase y categoría de peligro que describe la naturaleza del peligro que presenta un producto químico y, cuando corresponde, su grado de gravedad. Cada frase se identifica con la letra H seguida de tres dígitos: el primero indica el tipo de peligro (físico, para la salud o para el medio ambiente) y los dos siguientes corresponden a la numeración consecutiva según las propiedades intrínsecas de la sustancia o mezcla.
-\end{resumen}
-
 \subsection*{a) Definición y propósito}
-Una indicación de peligro (frase H) es una declaración asignada a una clase y categoría de peligro que describe la naturaleza del peligro que presenta un producto químico y, cuando corresponde, su grado de gravedad.
+Una indicación de peligro (frase H) es una declaración asignada a una clase y categoría de peligro que describe la naturaleza del peligro que presenta un producto químico y, cuando corresponde, su grado de gravedad \cite{valladolid}.
 
 \subsection*{b) Estructura y codificación alfanumérica}
 Cada frase H se identifica mediante una clave alfanumérica compuesta por la letra \textbf{«H»} (del inglés \textit{hazard statement}) seguida de tres dígitos.
@@ -259,12 +245,8 @@ Cada frase H se identifica mediante una clave alfanumérica compuesta por la let
 % =====================================================================
 \tarea{4}{Frases P (Consejos de Prudencia) según el SGA}
 
-\begin{resumen}
-  Las frases P (\textit{precautionary statements}) son consejos de prudencia: frases, pictogramas o una combinación de ambos que describen las medidas recomendadas para reducir al mínimo o prevenir los efectos nocivos derivados de la exposición a un producto peligroso, o de su manipulación o almacenamiento inapropiados. Se codifican con la letra P y tres dígitos; el primero indica el tipo de consejo (general, prevención, intervención, almacenamiento o eliminación) y los dos siguientes numeran cada consejo. Su sintaxis incluye barras oblicuas, puntos suspensivos, corchetes y el signo «+».
-\end{resumen}
-
 \subsection*{a) Definición}
-Un consejo de prudencia (o frase P) es una frase, un pictograma o una combinación de ambos que describe las medidas recomendadas que conviene adoptar para reducir al mínimo o prevenir los efectos nocivos derivados de la exposición a un producto peligroso, o por su manipulación o almacenamiento inapropiados.
+Un consejo de prudencia (o frase P) es una frase, un pictograma o una combinación de ambos que describe las medidas recomendadas que conviene adoptar para reducir al mínimo o prevenir los efectos nocivos derivados de la exposición a un producto peligroso, o por su manipulación o almacenamiento inapropiados \cite{valladolid}.
 
 \subsection*{b) Estructura del código}
 Se asigna una clave alfanumérica compuesta por la letra \textbf{«P»} (\textit{precautionary statement}) seguida de tres dígitos.
@@ -296,12 +278,8 @@ Los \textbf{dos dígitos siguientes} corresponden a la numeración consecutiva e
 % =====================================================================
 \tarea{5}{Número CAS (Chemical Abstracts Service)}
 
-\begin{resumen}
-  El número CAS es el número de registro único que el \textit{Chemical Abstracts Service} asigna a una sustancia química. Funciona como un identificador inequívoco a nivel internacional y permite identificar formalmente la sustancia en la Sección 3 de las Fichas de Datos de Seguridad (FDS) y en las etiquetas, evitando ambigüedades por nombres comerciales, sinonimias o nomenclaturas técnicas (IUPAC).
-\end{resumen}
-
 \subsection*{a) ¿Qué es?}
-Es el número de registro único asignado a una sustancia química por el \textit{Chemical Abstracts Service}.
+Es el número de registro único asignado a una sustancia química por el \textit{Chemical Abstracts Service} \cite{acs}.
 
 \subsection*{b) ¿Para qué sirve y para qué se utiliza?}
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
@@ -315,19 +293,13 @@ Es el número de registro único asignado a una sustancia química por el \texti
 % =====================================================================
 \tarea{6}{Ficha de Datos de Seguridad (FDS)}
 
-\begin{resumen}
-  Una \textbf{Ficha de Datos de Seguridad (FDS)} es el documento básico del Sistema Globalmente Armonizado (SGA) para la comunicación de peligros químicos en los lugares de trabajo. Su objetivo principal es proporcionar información exhaustiva y estandarizada sobre las propiedades de una sustancia o mezcla, sus peligros (físicos, para la salud humana y para el medio ambiente) y las medidas de protección y respuesta ante emergencias.
-
-  Permite a los empleadores desarrollar programas de protección laboral, formar a los trabajadores y adoptar medidas de conservación ambiental.
-\end{resumen}
-
 \subsection*{a) ¿Qué es y para qué sirve?}
 La FDS es el documento básico del SGA para la comunicación de peligros químicos en los lugares de trabajo. Proporciona información exhaustiva y estandarizada sobre las propiedades de una sustancia o mezcla, sus peligros (físicos, para la salud humana y para el medio ambiente) y las medidas de protección y respuesta ante emergencias.
 
 A partir de ella, los empleadores pueden desarrollar programas de protección laboral, formar a los trabajadores y adoptar medidas de conservación ambiental.
 
 \subsection*{b) Estructura y contenido actual de la FDS (16 secciones)}
-Bajo los lineamientos del SGA, toda FDS debe contener \textbf{16 secciones estandarizadas}, presentadas obligatoriamente en el siguiente orden:
+Bajo los lineamientos del SGA, toda FDS debe contener \textbf{16 secciones estandarizadas}, presentadas obligatoriamente en el siguiente orden \cite{escuela-sq}:
 
 \begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=5pt]
   \item \textbf{Identificación del producto:} incluye el identificador SGA del producto (coincidente con la etiqueta), sinónimos, usos recomendados, restricciones de uso, datos del proveedor (nombre, dirección, teléfono) y número telefónico de emergencias.
@@ -353,14 +325,10 @@ Bajo los lineamientos del SGA, toda FDS debe contener \textbf{16 secciones estan
 % =====================================================================
 \tarea{7}{Etiqueta de reactivo de laboratorio: definición y contenido}
 
-\begin{resumen}
-  La etiqueta de reactivo es la herramienta primaria e inmediata de comunicación de peligros en el laboratorio y en el lugar de trabajo: permite identificar el producto y reconocer de manera rápida sus riesgos intrínsecos antes de su utilización \cite{sga}. Según el Capítulo 1.4 del SGA, debe contener siete elementos estandarizados \cite{sga}.
-\end{resumen}
-
 \subsection*{a) Definición}
 Una \textbf{etiqueta de reactivo de laboratorio} es un conjunto de elementos de información escritos, impresos o gráficos relativos a un producto químico peligroso, los cuales se adhieren, imprimen o fijan en el recipiente que contiene la sustancia o en su embalaje exterior \cite{sga}.
 
-Su propósito fundamental es servir como la herramienta primaria e inmediata de comunicación de peligros, permitiendo al usuario identificar el producto y reconocer de manera rápida sus riesgos intrínsecos antes de su utilización \cite{sga}.
+Su propósito fundamental es servir como la herramienta primaria e inmediata de comunicación de peligros, permitiendo al usuario identificar el producto y reconocer de manera rápida sus riesgos intrínsecos antes de su utilización \cite{sga,istas}.
 
 \subsection*{b) Contenido obligatorio de la etiqueta según el SGA}
 Según lo establecido en el Capítulo 1.4 del Sistema Globalmente Armonizado, toda etiqueta de un reactivo químico peligroso debe contener los siguientes elementos estandarizados \cite{sga}:
@@ -385,13 +353,9 @@ Según lo establecido en el Capítulo 1.4 del Sistema Globalmente Armonizado, to
 % =====================================================================
 \tarea{8}{Matriz de incompatibilidad química por grupos reactivos (sábana de incompatibilidades)}
 
-\begin{resumen}
-  La matriz de incompatibilidad química basada en la reactividad de grupos funcionales (conocida comúnmente como la «sábana de incompatibilidades») sustituye el esquema tradicional de semáforo (rojo/verde) por un análisis cualitativo y cuantitativo de las reacciones químicas específicas que ocurren al mezclar o almacenar juntas distintas familias de sustancias o residuos peligrosos (RESPEL).
-\end{resumen}
-
 \subsection*{a) Componentes de la matriz:}
 
-\textbf{Clasificación por grupos reactivos (filas y columnas).} La tabla categoriza las sustancias y residuos en \textbf{41 grupos reactivos} según su estructura y comportamiento químico. Algunos ejemplos representativos son:
+\textbf{Clasificación por grupos reactivos (filas y columnas).} La tabla categoriza las sustancias y residuos en \textbf{41 grupos reactivos} según su estructura y comportamiento químico \cite{safetya,scribd}. Algunos ejemplos representativos son:
 
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
   \item \textbf{Grupo 1:} ácidos minerales no oxidantes.
@@ -422,7 +386,7 @@ Según lo establecido en el Capítulo 1.4 del Sistema Globalmente Armonizado, to
 \end{itemize}
 
 \subsection*{b) Explicación del uso paso a paso}
-Para verificar la compatibilidad de almacenamiento o mezcla entre dos sustancias mediante la sábana, se efectúan los siguientes pasos:
+Para verificar la compatibilidad de almacenamiento o mezcla entre dos sustancias mediante la sábana, se efectúan los siguientes pasos \cite{cummins}:
 
 \begin{enumerate}[label=\arabic*.,leftmargin=2em,itemsep=3pt]
   \item \textbf{Identificación del grupo reactivo:} se determina el número de grupo reactivo (del 1 al 41) al que pertenece cada sustancia o residuo a evaluar.
@@ -448,15 +412,12 @@ A continuación se adjunta la sábana de incompatibilidades de referencia.
 \thispagestyle{empty}
 \noindent\makebox[\textwidth][c]{\includegraphics[angle=90,width=\textwidth,height=\textheight,keepaspectratio]{Pendon-Incompatibilidad-final.pdf}}
 \restoregeometry
+\clearpage
 
 % =====================================================================
 % TAREA 9
 % =====================================================================
-{\let\clearpage\relax \tarea{9}{Tablas de clasificación de sustancias peligrosas según el SGA}}
-
-\begin{resumen}
-  A continuación se presentan y explican las 8 tablas de clasificación de sustancias peligrosas desarrolladas según los criterios técnicos del Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (SGA), estructuradas en formato de tabla para su inclusión en este documento.
-\end{resumen}
+\tarea{9}{Tablas de clasificación de sustancias peligrosas según el SGA}
 
 \subsection*{a) Gases peligrosos}
 El SGA clasifica los gases peligrosos considerando sus propiedades físicas (inflamabilidad, propiedades comburentes y estado de envasado a presión), así como su toxicidad aguda por inhalación. Los gases a presión se subdividen en cuatro grupos según su estado físico en el recipiente (comprimidos, licuados, licuados refrigerados y disueltos). Por su parte, los gases químicamente inestables son aquellos gases inflamables capaces de explotar incluso en ausencia de aire.
@@ -624,17 +585,13 @@ Las sustancias corrosivas comprenden aquellas que atacan destructivamente los ma
 % =====================================================================
 \tarea{10}{Gestión integral de residuos (OGA - UNAL y marco reglamentario)}
 
-\begin{resumen}
-  La gestión integral de residuos en la Universidad Nacional de Colombia, Sede Bogotá, comprende la definición, clasificación, desactivación, almacenamiento, transporte y disposición final de los residuos generados en laboratorios y campus, con especial atención a los residuos peligrosos (RESPEL) y a los lineamientos de la Oficina de Gestión Ambiental (OGA).
-\end{resumen}
-
 \subsection*{10.1 Definición de residuos}
 Un \textbf{residuo} o desecho es cualquier objeto, sustancia, elemento o producto en estado sólido, semisólido, líquido o gaseoso (contenido en recipientes o depósitos), cuyo generador desprende, descarta, rechaza o entrega, y que es susceptible de aprovechamiento o requiere tratamiento y disposición final.
 
 Un \textbf{Residuo Peligroso (RESPEL)} es aquel que, por sus características intrínsecas corrosivas, reactivas, explosivas, tóxicas, inflamables, infecciosas o radiactivas (CRETIB / CRERTI), puede causar riesgo o daño a la salud humana y al medio ambiente \cite{sga}.
 
 \subsection*{10.2 Clasificación de los residuos}
-De acuerdo con las directrices de la Oficina de Gestión Ambiental (OGA) de la Universidad Nacional de Colombia, Sede Bogotá, los residuos se dividen en:
+De acuerdo con las directrices de la Oficina de Gestión Ambiental (OGA) de la Universidad Nacional de Colombia, Sede Bogotá \cite{oga}, los residuos se dividen en:
 
 \textbf{a) Residuos no peligrosos}
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
@@ -668,7 +625,7 @@ La desactivación consiste en la aplicación de procesos físicos, químicos o b
 \end{itemize}
 
 \subsection*{10.4 Almacenamiento}
-El almacenamiento de residuos peligrosos exige condiciones estrictas de seguridad tanto en los laboratorios (acopio temporal) como en el Centro de Acopio Central de la OGA.
+El almacenamiento de residuos peligrosos exige condiciones estrictas de seguridad tanto en los laboratorios (acopio temporal) como en el Centro de Acopio Central de la OGA \cite{merck}.
 
 \textbf{a) Rotulado e identificación.} Todo recipiente debe estar etiquetado indicando el nombre del residuo, su código de peligrosidad SGA, fecha de generación y área de origen \cite{sga}.
 
@@ -698,12 +655,29 @@ La eliminación final se lleva a cabo según la naturaleza del residuo a través
 
 % ---------- Referencias ----------
 \clearpage
-\begin{thebibliography}{9}
+\phantomsection
+\addcontentsline{toc}{section}{Referencias}
+\begin{thebibliography}{99}
+\raggedright
 
-  \bibitem{sga} Naciones Unidas, Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (SGA), 4ª ed. rev., Doc. ST/SG/AC.10/30/Rev.4, Nueva York y Ginebra: Naciones Unidas, 2011
-  \bibitem{oga} Oficina de Gestión Ambiental, Universidad Nacional de Colombia, Sede Bogotá. \textit{Sustancias químicas}. \url{https://ogabogota.unal.edu.co/sustancias-quimicas}
-  \bibitem{merck} Merck. \textit{Cartilla de seguridad en el laboratorio}.
-  \bibitem{icontec} ICONTEC. \textit{Norma técnica colombiana sobre señalización}.
+  \bibitem{valencia} Universitat de València. (s.f.). \textit{Cuídate en el laboratorio y protege el medio ambiente}. [PDF].
+  \bibitem{instrumentalia} Instrumentalia. (s.f.). \textit{Pera pipeteadora DN-101}. \url{https://instrumentalia.com.co/Instrumentalia-Informa/Enviar/pera-pipeteadora-dn-101.html}
+  \bibitem{fiquiciencia} FIQUICIENCIA. (2019). \textit{Preparación de filtros (Práctica)} [Video]. YouTube. \url{https://www.youtube.com/watch?v=N6LV3OGVYZ8}
+  \bibitem{avilext} Extintores Avilext. (s.f.). \textit{Productos}. \url{https://www.extintoresavilext.es/productos/}
+  \bibitem{sanchez} Sánchez Montalvo, J. de J. (2023, 18 de octubre). \textit{¿Qué es la NOM-018-STPS-2015?} ISQUISA. \url{https://isquisa.com/es/blog/que-es-la-nom-018-stps-2015}
+  \bibitem{instituto-seguridad} Instituto de Seguridad. (2024, 17 de julio). \textit{Clasificación de sustancias químicas según la ONU: clave para un trabajo seguro}. \url{https://www.institutodeseguridad.edu.pe/}
+  \bibitem{codigo-color} Código de Color. (s.f.). \textit{Rombo NFPA 704}. \url{https://codigodecolor.com/industriales/rombo-nfpa-704/}
+  \bibitem{valladolid} Servicio de Prevención de la Universidad de Valladolid. (s.f.). \textit{Frases H y P: Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos}. [PDF].
+  \bibitem{acs} American Chemical Society. (s.f.). \textit{CAS REGISTRY}. CAS. \url{https://www.cas.org/es-es/cas-data/cas-registry}
+  \bibitem{escuela-sq} Escuela de Seguridad Química. (2022). \textit{Contenido de las Fichas de Datos de Seguridad (FDS)}. \url{https://escuelasq.com/contenido-de-las-fichas-de-datos-de-seguridad-fds/}
+  \bibitem{istas} ISTAS. (s.f.). \textit{La etiqueta de un producto químico}. \url{https://istas.net/istas/riesgo-quimico/intervencion-sindical-frente-al-riesgo-quimico/identificar-los-peligros/}
+  \bibitem{safetya} SafetYA. (2021, 25 de noviembre). \textit{Matriz de compatibilidad de productos químicos}. \url{https://safetya.co/matriz-de-compatibilidad-de-productos-quimicos/}
+  \bibitem{scribd} \textit{Matriz de compatibilidad de PQ}. (s.f.). Scribd. \url{https://es.scribd.com/document/515956942/MATRIZ-DE-COMPATIBILIDAD-DE-PQ}
+  \bibitem{icontec} Normas Icontec. (2025, 20 de febrero). \textit{Normas Icontec 2025 para trabajos escritos -- Guía Fácil}. \url{https://normasicontec.co/}
+  \bibitem{cummins} Cummins Perú S.A.C. (2022). \textit{Reglamento interno de seguridad, salud ocupacional y medio ambiente} (Versión 06). [PDF].
+  \bibitem{sga} Naciones Unidas. (2017). \textit{Sistema Globalmente Armonizado de Clasificación y Etiquetado de Productos Químicos (SGA)} (7ª ed. rev., Anexo 1). Nueva York y Ginebra: Naciones Unidas.
+  \bibitem{oga} Oficina de Gestión Ambiental, Universidad Nacional de Colombia, Sede Bogotá. (2020). \textit{Residuos}. \url{https://ogabogota.unal.edu.co/componente-antropico/residuos/}
+  \bibitem{merck} Merck. (s.f.). \textit{Cartilla de seguridad en el laboratorio}.
 \end{thebibliography}
 
 \end{document}
