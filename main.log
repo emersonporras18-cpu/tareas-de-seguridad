@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.10)  30 NOV 2026 21:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.10)  30 NOV 2026 22:00
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1570,7 +1570,7 @@ Underfull \hbox (badness 4492) in paragraph at lines 784--785
 
 [29] [30] [31] [32] [33]
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 9
-11.
+10.
  (/usr/share/texmf/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) [34
@@ -1587,10 +1587,10 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: B5C1C8B4139376EB2F84F1D9CAAB5374;7459.
  ) 
 Here is how much of TeX's memory you used:
- 32930 strings out of 476120
- 650783 string characters out of 5793657
+ 32928 strings out of 476120
+ 650762 string characters out of 5793657
  1952975 words of memory out of 5000000
- 54235 multiletter control sequences out of 15000+600000
+ 54234 multiletter control sequences out of 15000+600000
  629748 words of font info for 76 fonts, out of 8000000 for 9000
  40 hyphenation exceptions out of 8191
  93i,13n,99p,1001b,654s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1603,10 +1603,10 @@ mr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy7.pf
 b></usr/share/texmf/fonts/type1/public/lm/lmtk10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtti10.pfb>
-Output written on main.pdf (36 pages, 2313777 bytes).
+Output written on main.pdf (36 pages, 2313504 bytes).
 PDF statistics:
- 702 PDF objects out of 1000 (max. 8388607)
- 587 compressed objects within 6 object streams
- 184 named destinations out of 1000 (max. 500000)
+ 700 PDF objects out of 1000 (max. 8388607)
+ 585 compressed objects within 6 object streams
+ 183 named destinations out of 1000 (max. 500000)
  13156 words of extra memory for PDF output out of 14400 (max. 10000000)
 
