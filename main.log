@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.10)  30 NOV 2026 22:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.10)  30 NOV 2026 22:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1085,13 +1085,13 @@ Package microtype Info: Loading generic protrusion settings for font family
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10.95> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 273.
  [8] [9] [10]
-[11]
-<etiquetasga.jpg, id=296, 1027.84pt x 578.16pt>
+<etiquetasga.jpg, id=283, 1027.84pt x 578.16pt>
 File: etiquetasga.jpg Graphic file (type jpg)
 <use etiquetasga.jpg>
 Package pdftex.def Info: etiquetasga.jpg  used on input line 352.
 (pdftex.def)             Requested size: 448.42822pt x 252.23862pt.
- [12 <./etiquetasga.jpg>] [13] [14]
+
+[11] [12 <./etiquetasga.jpg>] [13] [14]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: letterpaper
@@ -1548,7 +1548,7 @@ Underfull \hbox (badness 5847) in paragraph at lines 735--735
 []|\T1/lmr/m/n/10.95 Laboratorios clí-ni-cos, ma-ne-jo de
  []
 
-[27] [28]
+[27]
 Underfull \hbox (badness 4608) in paragraph at lines 778--778
 []|\T1/lmr/m/n/10 Protección con-tra in-
  []
@@ -1568,12 +1568,13 @@ Underfull \hbox (badness 4492) in paragraph at lines 784--785
 []|\T1/lmr/m/n/10 Gases iner-tes (ar-gón,
  []
 
-[29] [30] [31] [32] [33]
+[28] [29] [30] [31] [32] [33]
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 9
 10.
  (/usr/share/texmf/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) [34
+)
+[34
 
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}] [35] (./main.aux
 LaTeX Info: Redefining \. on input line 11.
@@ -1593,7 +1594,7 @@ Here is how much of TeX's memory you used:
  54234 multiletter control sequences out of 15000+600000
  629748 words of font info for 76 fonts, out of 8000000 for 9000
  40 hyphenation exceptions out of 8191
- 93i,13n,99p,1001b,654s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 93i,13n,99p,1001b,648s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx8.pfb></us
 r/share/texmf/fonts/type1/public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/pu
@@ -1603,7 +1604,7 @@ mr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy7.pf
 b></usr/share/texmf/fonts/type1/public/lm/lmtk10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmtt10.pfb></usr/share/texmf/fonts/type1/public/lm/lmtti10.pfb>
-Output written on main.pdf (36 pages, 2313504 bytes).
+Output written on main.pdf (36 pages, 2313707 bytes).
 PDF statistics:
  700 PDF objects out of 1000 (max. 8388607)
  585 compressed objects within 6 object streams
