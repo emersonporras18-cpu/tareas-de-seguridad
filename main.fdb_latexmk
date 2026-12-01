@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796006733.54718 "c:/Users/Janus/Downloads/Tareas de seguridad/main.tex" "main.pdf" "main" 1796006736.08937 0
+["pdflatex"] 1796008620.06968 "c:/Users/Janus/Downloads/Tareas de seguridad/main.tex" "main.pdf" "main" 1796008622.66688 0
   "C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc" 1256929440 2375 baa924870cfb487815765f9094cf3728 ""
   "C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc" 1256929440 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
   "C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc" 1256929440 2840 216e6e45ad352e2456e1149f28885bee ""
@@ -217,12 +217,12 @@
   "C:/Users/Janus/AppData/Roaming/MiKTeX/tex/latex/tikzfill/tikzfill.image.sty" 1776944018 1128 fcb8e0a841fdd8e8bb2494b8f61dd28f ""
   "C:/Users/Janus/AppData/Roaming/MiKTeX/tex/latex/tikzfill/tikzlibraryfill.image.code.tex" 1776944018 11087 a8e863ed8feeea219c8e48e5ac59d76d ""
   "Pendon-Incompatibilidad-final.pdf" 1796004875 1708726 4b40a8690616179a66167b2acdd463aa ""
-  "c:/Users/Janus/Downloads/Tareas de seguridad/main.tex" 1796006730 50992 544d6da7bd7b7f1e0e696fb0270aaee4 ""
+  "c:/Users/Janus/Downloads/Tareas de seguridad/main.tex" 1796008618 51004 874db2ef30b5902b4396ba98f864f74d ""
   "etiquetasga.jpg" 1796004640 144465 9e379b9273f80a7b3b9e5651a85bb027 ""
-  "main.aux" 1796006735 6456 77d36fbfcb8d058eca4df3d88ba5eb8d "pdflatex"
-  "main.out" 1796006735 4188 41311f1f514cb25baa65f068c4108579 "pdflatex"
-  "main.tex" 1796006730 50992 544d6da7bd7b7f1e0e696fb0270aaee4 ""
-  "main.toc" 1796006735 1191 4dc1ae0667864c61929fb7a0c237fc5b "pdflatex"
+  "main.aux" 1796008622 6456 77d36fbfcb8d058eca4df3d88ba5eb8d "pdflatex"
+  "main.out" 1796008622 4188 41311f1f514cb25baa65f068c4108579 "pdflatex"
+  "main.tex" 1796008618 51004 874db2ef30b5902b4396ba98f864f74d ""
+  "main.toc" 1796008622 1191 4dc1ae0667864c61929fb7a0c237fc5b "pdflatex"
   (generated)
   "main.aux"
   "main.log"
