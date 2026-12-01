@@ -52,15 +52,16 @@
 
 % ---------- Formato de párrafo ----------
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.6em}
+\setlength{\parskip}{0.5em}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
 \captionsetup{font=small,labelfont=bf}
 
 % ---------- Macros ----------
 
 % Inicia una tarea, conservando el título junto con su contenido: \tarea{número}{título}
 \newcommand{\tarea}[2]{%
-  \par\addvspace{1.2em}%
-  \needspace{3\baselineskip}%
+  \par\addvspace{0.9em}%
+  \needspace{2\baselineskip}%
   \begin{tcolorbox}[colback=azul!8,colframe=azul,boxrule=0.8pt,arc=2pt]
     {\large\bfseries Tarea #1}\\[2pt]{\Large\bfseries #2}
   \end{tcolorbox}
@@ -84,7 +85,8 @@
   \begin{table}[H]
     \centering
     \caption{#2}
-    \renewcommand{\arraystretch}{1.25}
+    \renewcommand{\arraystretch}{1.1}
+    \small
     \begin{tabularx}{\textwidth}{#1}
     \toprule
     \BODY
@@ -659,12 +661,12 @@ La eliminación final se lleva a cabo según la naturaleza del residuo a través
 \subsection*{a) Signos de advertencia}
 Su propósito es avisar sobre un peligro potencial o un riesgo cercano. No prohíben una acción, sino que piden precaución y atención al entorno \cite{gonzalez}. Se reconocen por su forma triangular, fondo amarillo, borde negro y símbolo negro.
 
-\figura[0.55]{imagenes/tarea11_advertencia.png}{Signos de advertencia.}
+\figura[0.60]{imagenes/tarea11_advertencia.png}{Signos de advertencia.}
 
 \subsection*{b) Signos de prohibición}
 Estas señales introducen un comportamiento que probablemente causaría un peligro. Son mandatos directos de lo que no se debe hacer \cite{mundo-laboral}. Su diseño habitual es circular, con fondo blanco, borde rojo y una barra diagonal roja.
 
-\figura[0.55]{imagenes/tarea11_prohibicion.png}{Signos de prohibición.}
+\figura[0.60]{imagenes/tarea11_prohibicion.png}{Signos de prohibición.}
 
 % =====================================================================
 % TAREA 12
@@ -673,7 +675,7 @@ Estas señales introducen un comportamiento que probablemente causaría un pelig
 
 Estas señales imponen un comportamiento obligatorio. Se utilizan para indicar que es necesario el uso de equipo de protección personal (EPP) o seguir una instrucción específica para evitar accidentes \cite{cadiz}. Se identifican por su forma circular, fondo azul y símbolo blanco.
 
-\figura[0.6]{imagenes/tarea12_auxilio.png}{Signos de auxilio o prescripción.}
+\figura[0.66]{imagenes/tarea12_auxilio.png}{Signos de auxilio o prescripción.}
 
 % =====================================================================
 % TAREA 13
@@ -682,7 +684,7 @@ Estas señales imponen un comportamiento obligatorio. Se utilizan para indicar q
 
 Estas señales no solo sugieren, sino que exigen un comportamiento específico o el uso de un equipo de protección individual (EPI). Su incumplimiento suele acarrear sanciones, ya que están puestas para proteger la integridad física del trabajador o visitante \cite{cadiz}. Comparten la forma circular, el fondo azul y el símbolo blanco de las señales de prescripción.
 
-\figura[0.6]{imagenes/tarea13_obligatoriedad.png}{Señales de obligatoriedad.}
+\figura[0.66]{imagenes/tarea13_obligatoriedad.png}{Señales de obligatoriedad.}
 
 % =====================================================================
 % TAREA 14
@@ -691,7 +693,7 @@ Estas señales no solo sugieren, sino que exigen un comportamiento específico o
 
 Son aquellas que sirven para guiar, identificar y localizar servicios, lugares o instalaciones específicas. No imponen una norma de seguridad crítica, sino que optimizan la circulación y el uso del espacio \cite{cadiz}. Suelen ser rectangulares, con fondo azul o verde y símbolo blanco.
 
-\figura[0.6]{imagenes/tarea14_informacion.png}{Señales de información.}
+\figura[0.66]{imagenes/tarea14_informacion.png}{Señales de información.}
 
 % =====================================================================
 % TAREA 15
@@ -700,7 +702,7 @@ Son aquellas que sirven para guiar, identificar y localizar servicios, lugares o
 
 Son señales que proporcionan indicaciones sobre las vías de evacuación, los primeros auxilios o los dispositivos de salvamento. A diferencia de las de advertencia o prohibición, estas aparecen cuando algo ya ha salido mal y se necesita una solución inmediata \cite{cadiz}. Se caracterizan por su fondo verde, símbolo blanco y forma rectangular.
 
-\figura[0.6]{imagenes/tarea15_salvamento.png}{Señales de salvamento.}
+\figura[0.66]{imagenes/tarea15_salvamento.png}{Señales de salvamento.}
 
 % =====================================================================
 % TAREA 16
@@ -709,7 +711,7 @@ Son señales que proporcionan indicaciones sobre las vías de evacuación, los p
 
 Los guantes de protección se eligen según el riesgo del trabajo y el pictograma normalizado que identifica su campo de aplicación \cite{largo}. No todos los guantes sirven para todo: un guante resistente al corte puede no ser impermeable a un disolvente, y uno químico puede perder protección frente a objetos calientes.
 
-\figura[0.55]{imagenes/tarea16_guantes.png}{Pictogramas de los guantes de seguridad según el riesgo.}
+\figura[0.58]{imagenes/tarea16_guantes.png}{Pictogramas de los guantes de seguridad según el riesgo.}
 
 \begin{tablaestandar}{lXX}{Tipos de guantes de seguridad y su aplicación.}
   \textbf{Tipo de guante} & \textbf{Pictograma / riesgo} & \textbf{Uso principal}\\
@@ -729,7 +731,7 @@ Los guantes de protección se eligen según el riesgo del trabajo y el pictogram
 
 Las caretas y mascarillas con filtro protegen las vías respiratorias frente a partículas y gases. El filtro debe corresponder al contaminante y a su concentración: un filtro para partículas no retiene vapores orgánicos, y uno químico saturado deja pasar el contaminante \cite{family-dental}.
 
-\figura[0.55]{imagenes/tarea17_filtros.png}{Tipos de filtros para caretas de laboratorio.}
+\figura[0.60]{imagenes/tarea17_filtros.png}{Tipos de filtros para caretas de laboratorio.}
 
 \begin{tablaestandar}{lXX}{Tipos de filtros y contaminantes que retienen.}
   \textbf{Filtro} & \textbf{Contaminante} & \textbf{Observaciones}\\
@@ -840,37 +842,36 @@ Para que un botiquín sea realmente funcional, debe estar organizado en cuatro c
 \subsection*{a) Cinco imágenes de seguridad química}
 En el edificio de Química se encuentran señales que informan sobre riesgos, obligaciones y rutas de emergencia \cite{alcaldia,english-around,gestion-calidad,safetyculture}. Las cinco imágenes solicitadas corresponden a los siguientes tipos:
 
-\figura[0.45]{imagenes/tarea21_seguridad_1.png}{Clasificación de sustancias según la Directiva Europea (pictogramas SGA).}
+\figura[0.55]{imagenes/tarea21_seguridad_1.png}{Clasificación de sustancias según la Directiva Europea (pictogramas SGA).}
 
 Los pictogramas SGA son rombos blancos con borde rojo y símbolos negros. Identifican peligros físicos, para la salud o para el medio ambiente (inflamables, corrosivos, tóxicos, comburentes, etc.).
 
-\figura[0.45]{imagenes/tarea21_seguridad_2.png}{Signos de salvamento.}
+\figura[0.55]{imagenes/tarea21_seguridad_2.png}{Signos de salvamento.}
 
 Las señales de salvamento son rectangulares, de fondo verde y símbolo blanco. Indican salidas de emergencia, rutas de evacuación, puntos de encuentro, duchas y lavaojos.
 
-\figura[0.45]{imagenes/tarea21_seguridad_3.png}{Signos de auxilio.}
+\figura[0.55]{imagenes/tarea21_seguridad_3.png}{Signos de auxilio.}
 
 Las señales de auxilio son circulares, de fondo azul y símbolo blanco. Señalan la ubicación del botiquín, camilla, teléfono de emergencia y equipos de primeros auxilios.
 
-\figura[0.45]{imagenes/tarea21_seguridad_4.png}{Signos de advertencia.}
+\figura[0.55]{imagenes/tarea21_seguridad_4.png}{Signos de advertencia.}
 
 Las señales de advertencia son triangulares, de fondo amarillo, borde negro y símbolo negro. Previenen sobre riesgos eléctricos, incendio, sustancias corrosivas o superficies calientes.
 
-\figura[0.45]{imagenes/tarea21_seguridad_5.png}{Signos de obligatoriedad.}
+\figura[0.55]{imagenes/tarea21_seguridad_5.png}{Signos de obligatoriedad.}
 
 Las señales de obligatoriedad son circulares, de fondo azul y símbolo blanco. Exigen el uso de gafas, guantes, bata, protección auditiva o respiratoria.
 
 \subsection*{b) Imagen de seguridad en el transporte}
-\figura[0.45]{imagenes/tarea21_transporte.png}{Clasificación de sustancias químicas según la ONU para el transporte.}
+\figura[0.55]{imagenes/tarea21_transporte.png}{Clasificación de sustancias químicas según la ONU para el transporte.}
 
 En el transporte, las mercancías peligrosas se identifican con paneles naranja, números UN y rombos de clase de peligro \cite{transportes-extremadura}. Estos elementos permiten reconocer la sustancia y actuar con rapidez en caso de accidente.
 
 
 % ---------- Referencias ----------
-\clearpage
+\begin{thebibliography}{99}
 \phantomsection
 \addcontentsline{toc}{section}{Referencias}
-\begin{thebibliography}{99}
 \raggedright
 \small
 

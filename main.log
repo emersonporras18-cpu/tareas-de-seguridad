@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.10)  30 NOV 2026 22:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.10)  30 NOV 2026 22:57
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -895,7 +895,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip70
 )
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 97
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 99
 .
 
 (/usr/share/texmf/tex/latex/lm/t1lmr.fd
@@ -912,26 +912,26 @@ LaTeX Info: Redefining \% on input line 11.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 97.
-LaTeX Font Info:    ... okay on input line 97.
-LaTeX Info: Redefining \. on input line 97.
-LaTeX Info: Redefining \% on input line 97.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Info: Redefining \. on input line 99.
+LaTeX Info: Redefining \% on input line 99.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -967,12 +967,12 @@ LaTeX Info: Redefining \% on input line 97.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 97.
-Package microtype Info: Applying patch `item' on input line 97.
-Package microtype Info: Applying patch `toc' on input line 97.
-Package microtype Info: Applying patch `eqnum' on input line 97.
-Package microtype Info: Applying patch `footnote' on input line 97.
-Package microtype Info: Applying patch `verbatim' on input line 97.
+LaTeX Info: Redefining \microtypecontext on input line 99.
+Package microtype Info: Applying patch `item' on input line 99.
+Package microtype Info: Applying patch `toc' on input line 99.
+Package microtype Info: Applying patch `eqnum' on input line 99.
+Package microtype Info: Applying patch `footnote' on input line 99.
+Package microtype Info: Applying patch `verbatim' on input line 99.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1011,41 +1011,41 @@ Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
 \c@lstlisting=\count353
-Package hyperref Info: Link coloring ON on input line 97.
+Package hyperref Info: Link coloring ON on input line 99.
 
 (./main.out) (./main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1
-12.
+14.
  (/usr/share/texmf/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
-12.
+14.
 
 (/usr/share/texmf/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-112.
+114.
 
 (/usr/share/texmf/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-112.
+114.
 
 (/usr/share/texmf/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 112.
+(Font)              <10.95> on input line 114.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 112.
+(Font)              <8> on input line 114.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 112.
+(Font)              <6> on input line 114.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
@@ -1061,12 +1061,12 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.127 \clearpage
+l.129 \clearpage
                  [1]
 <imagenes/pera_pipeteo.png, id=171, 321.2pt x 321.2pt>
 File: imagenes/pera_pipeteo.png Graphic file (type png)
 <use imagenes/pera_pipeteo.png>
-Package pdftex.def Info: imagenes/pera_pipeteo.png  used on input line 147.
+Package pdftex.def Info: imagenes/pera_pipeteo.png  used on input line 149.
 (pdftex.def)             Requested size: 212.41261pt x 212.41905pt.
  [2
 
@@ -1075,32 +1075,32 @@ Package pdftex.def Info: imagenes/pera_pipeteo.png  used on input line 147.
 File: imagenes/doblado_papel_filtro.png Graphic file (type png)
 <use imagenes/doblado_papel_filtro.png>
 Package pdftex.def Info: imagenes/doblado_papel_filtro.png  used on input line 
-158.
+160.
 (pdftex.def)             Requested size: 259.6186pt x 261.25372pt.
 <imagenes/extintores.png, id=184, 951.555pt x 358.33875pt>
 File: imagenes/extintores.png Graphic file (type png)
 <use imagenes/extintores.png>
-Package pdftex.def Info: imagenes/extintores.png  used on input line 163.
+Package pdftex.def Info: imagenes/extintores.png  used on input line 165.
 (pdftex.def)             Requested size: 306.81741pt x 115.54012pt.
  [3 <./imagenes/doblado_papel_filtro.png (PNG copy)>]
 <imagenes/tarea2_sga_pictogramas.png, id=196, 1418.29875pt x 754.82pt>
 File: imagenes/tarea2_sga_pictogramas.png Graphic file (type png)
 <use imagenes/tarea2_sga_pictogramas.png>
 Package pdftex.def Info: imagenes/tarea2_sga_pictogramas.png  used on input lin
-e 188.
+e 190.
 (pdftex.def)             Requested size: 259.6186pt x 138.16525pt.
  [4 <./imagenes/extintores.png (PNG copy)>]
 <imagenes/tarea2_onu_pictogramas.png, id=205, 1381.16pt x 770.88pt>
 File: imagenes/tarea2_onu_pictogramas.png Graphic file (type png)
 <use imagenes/tarea2_onu_pictogramas.png>
 Package pdftex.def Info: imagenes/tarea2_onu_pictogramas.png  used on input lin
-e 193.
+e 195.
 (pdftex.def)             Requested size: 259.6186pt x 144.89252pt.
 <imagenes/tarea2_directiva_europea.png, id=207, 1381.16pt x 770.88pt>
 File: imagenes/tarea2_directiva_europea.png Graphic file (type png)
 <use imagenes/tarea2_directiva_europea.png>
 Package pdftex.def Info: imagenes/tarea2_directiva_europea.png  used on input l
-ine 202.
+ine 204.
 (pdftex.def)             Requested size: 283.22162pt x 158.06671pt.
 
 [5 <./imagenes/tarea2_sga_pictogramas.png (PNG copy)> <./imagenes/tarea2_onu_pi
@@ -1108,29 +1108,32 @@ ctogramas.png (PNG copy)>]
 <imagenes/tarea2_nfpa_704.png, id=218, 556.0775pt x 556.0775pt>
 File: imagenes/tarea2_nfpa_704.png Graphic file (type png)
 <use imagenes/tarea2_nfpa_704.png>
-Package pdftex.def Info: imagenes/tarea2_nfpa_704.png  used on input line 207.
+Package pdftex.def Info: imagenes/tarea2_nfpa_704.png  used on input line 209.
 (pdftex.def)             Requested size: 212.41261pt x 212.4147pt.
  [6 <./imagenes/tarea2_directiva_europea.png (PNG copy)> <./imagenes/tarea2_nfp
 a_704.png>] [7]
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2
-68.
+Underfull \hbox (badness 4156) in paragraph at lines 262--262
+[]|\T1/lmr/m/n/10 Instrucciones pa-ra evi-tar ex-po-si-cio-nes,
+ []
 
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2
+70.
 (/usr/share/texmf/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10.95> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 268.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 270.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [8] [9] [10] [11]
-<etiquetasga.jpg, id=302, 1027.84pt x 578.16pt>
+ [8] [9] [10]
+<etiquetasga.jpg, id=289, 1027.84pt x 578.16pt>
 File: etiquetasga.jpg Graphic file (type jpg)
 <use etiquetasga.jpg>
-Package pdftex.def Info: etiquetasga.jpg  used on input line 347.
+Package pdftex.def Info: etiquetasga.jpg  used on input line 349.
 (pdftex.def)             Requested size: 448.42822pt x 252.23862pt.
- [12 <./etiquetasga.jpg>] [13] [14]
+ [11] [12 <./etiquetasga.jpg>] [13] [14]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: letterpaper
@@ -1171,104 +1174,98 @@ ion: found PDF version <1.7>, but at most version <1.5> allowed
 File: Pendon-Incompatibilidad-final.pdf Graphic file (type pdf)
 <use Pendon-Incompatibilidad-final.pdf>
 Package pdftex.def Info: Pendon-Incompatibilidad-final.pdf  used on input line 
-411.
+413.
 (pdftex.def)             Requested size: 2845.26877pt x 1991.68806pt.
 [15
 
  <./Pendon-Incompatibilidad-final.pdf>]
-Underfull \hbox (badness 2582) in paragraph at lines 427--427
+Underfull \hbox (badness 2582) in paragraph at lines 429--429
 []|\T1/lmr/bx/n/10 Indicación de pe-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 427--428
+Underfull \hbox (badness 10000) in paragraph at lines 429--430
 []|\T1/lmr/bx/n/10 Palabra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 430--430
+Underfull \hbox (badness 10000) in paragraph at lines 432--432
 []|\T1/lmr/m/n/10 Gases in-fla-ma-
  []
 
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 430.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 430.
 
-Underfull \hbox (badness 10000) in paragraph at lines 430--430
+Underfull \hbox (badness 10000) in paragraph at lines 432--432
 []|\T1/lmr/m/n/10 Gas ex-tre-ma-da-men-te
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 431--431
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
 []|\T1/lmr/m/n/10 Gases in-fla-ma-
  []
 
 
-Underfull \hbox (badness 6741) in paragraph at lines 432--432
+Underfull \hbox (badness 6741) in paragraph at lines 434--434
 []|\T1/lmr/m/n/10 Gases quí-mi-ca-
  []
 
 
-Underfull \hbox (badness 7814) in paragraph at lines 432--432
+Underfull \hbox (badness 7814) in paragraph at lines 434--434
 []|\T1/lmr/m/n/10 Gas in-fla-ma-ble ines-ta-ble a
  []
 
 
-Underfull \hbox (badness 2961) in paragraph at lines 432--432
+Underfull \hbox (badness 2961) in paragraph at lines 434--434
 []|\T1/lmr/m/n/10 Puede ex-plo-tar in-clu-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 432--433
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 []|\T1/lmr/m/n/10 Sin pa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 432--433
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 \T1/lmr/m/n/10 la-bra
  []
 
 
-Underfull \hbox (badness 6741) in paragraph at lines 433--433
+Underfull \hbox (badness 6741) in paragraph at lines 435--435
 []|\T1/lmr/m/n/10 Gases quí-mi-ca-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 433--434
+Underfull \hbox (badness 10000) in paragraph at lines 435--436
 []|\T1/lmr/m/n/10 Sin pa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 433--434
+Underfull \hbox (badness 10000) in paragraph at lines 435--436
 \T1/lmr/m/n/10 la-bra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 434--434
+Underfull \hbox (badness 10000) in paragraph at lines 436--436
 []|\T1/lmr/m/n/10 Gases com-bu-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 435--435
+Underfull \hbox (badness 10000) in paragraph at lines 437--437
 []|\T1/lmr/m/n/10 Comprimido
  []
 
 
-Underfull \hbox (badness 4242) in paragraph at lines 435--435
+Underfull \hbox (badness 4242) in paragraph at lines 437--437
 \T1/lmr/m/n/10 / li-cua-do /
  []
 
 
-Underfull \hbox (badness 1418) in paragraph at lines 437--437
+Underfull \hbox (badness 1418) in paragraph at lines 439--439
 []|\T1/lmr/m/n/10 Concentración le-tal $\OML/lmm/m/it/10 CL[] \OMS/lmsy/m/n/10 
 ^^T
  []
 
 
-Underfull \hbox (badness 7030) in paragraph at lines 438--438
+Underfull \hbox (badness 7030) in paragraph at lines 440--440
 []|\T1/lmr/m/n/10 Nocivo si se inha-la
  []
 
@@ -1277,48 +1274,38 @@ Underfull \hbox (badness 7030) in paragraph at lines 438--438
 
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/
 dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}]
-Underfull \hbox (badness 10000) in paragraph at lines 450--451
+Underfull \hbox (badness 10000) in paragraph at lines 452--453
 []|\T1/lmr/bx/n/10 Palabra
  []
 
 
-Underfull \hbox (badness 3179) in paragraph at lines 450--451
+Underfull \hbox (badness 3179) in paragraph at lines 452--453
 \T1/lmr/bx/n/10 de ad-ver-
  []
 
 
-Underfull \hbox (badness 3460) in paragraph at lines 459--459
+Underfull \hbox (badness 3460) in paragraph at lines 461--461
 []|\T1/lmr/m/n/10 Objetos ex-tre-ma-da-men-te in-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 459--460
+Underfull \hbox (badness 10000) in paragraph at lines 461--462
 []|\T1/lmr/m/n/10 Sin pa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 459--460
+Underfull \hbox (badness 10000) in paragraph at lines 461--462
 \T1/lmr/m/n/10 la-bra de
  []
 
 
-Underfull \hbox (badness 2582) in paragraph at lines 471--471
+Underfull \hbox (badness 2582) in paragraph at lines 473--473
 []|\T1/lmr/bx/n/10 Indicación de pe-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 471--472
+Underfull \hbox (badness 10000) in paragraph at lines 473--474
 []|\T1/lmr/bx/n/10 Palabra
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 474--474
-[]|\T1/lmr/m/n/10 Líquidos in-fla-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 475--475
-[]|\T1/lmr/m/n/10 Líquidos in-fla-
  []
 
 
@@ -1332,33 +1319,33 @@ Underfull \hbox (badness 10000) in paragraph at lines 477--477
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 477--477
-[]|\T1/lmr/m/n/10 Líquido com-bus-ti-ble
- []
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 478--478
-[]|\T1/lmr/m/n/10 Sólido in-fla-ma-ble
+[]|\T1/lmr/m/n/10 Líquidos in-fla-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 479--479
+[]|\T1/lmr/m/n/10 Líquidos in-fla-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 479--479
+[]|\T1/lmr/m/n/10 Líquido com-bus-ti-ble
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 480--480
 []|\T1/lmr/m/n/10 Sólido in-fla-ma-ble
  []
 
 
-Underfull \hbox (badness 1975) in paragraph at lines 480--480
+Underfull \hbox (badness 10000) in paragraph at lines 481--481
+[]|\T1/lmr/m/n/10 Sólido in-fla-ma-ble
+ []
+
+
+Underfull \hbox (badness 1975) in paragraph at lines 482--482
 []|\T1/lmr/m/n/10 Contienen com-po-nen-tes in-fla-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 480--481
-[]|\T1/lmr/m/n/10 Peligro /
- []
-
-
-Underfull \hbox (badness 2277) in paragraph at lines 482--482
-\T1/lmr/m/n/10 des-pren-de ga-ses in-fla-
  []
 
 
@@ -1366,205 +1353,195 @@ Underfull \hbox (badness 10000) in paragraph at lines 482--483
 []|\T1/lmr/m/n/10 Peligro /
  []
 
+
+Underfull \hbox (badness 2277) in paragraph at lines 484--484
+\T1/lmr/m/n/10 des-pren-de ga-ses in-fla-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 484--485
+[]|\T1/lmr/m/n/10 Peligro /
+ []
+
 [17]
-Underfull \hbox (badness 2582) in paragraph at lines 494--494
+Underfull \hbox (badness 2582) in paragraph at lines 496--496
 []|\T1/lmr/bx/n/10 Indicación de pe-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 494--495
+Underfull \hbox (badness 10000) in paragraph at lines 496--497
 []|\T1/lmr/bx/n/10 Palabra
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 501--501
+Underfull \hbox (badness 10000) in paragraph at lines 503--503
 \T1/lmr/m/n/10 (inha-la-ción de
  []
 
 
-Underfull \hbox (badness 8038) in paragraph at lines 502--502
+Underfull \hbox (badness 8038) in paragraph at lines 504--504
 []|\T1/lmr/m/n/10 STOT (ex-po-si-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 503--503
+Underfull \hbox (badness 10000) in paragraph at lines 505--505
 []|\T1/lmr/m/n/10 STOT (ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 503--503
+Underfull \hbox (badness 10000) in paragraph at lines 505--505
 \T1/lmr/m/n/10 po-si-cio-nes
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 504--504
+Underfull \hbox (badness 10000) in paragraph at lines 506--506
 []|\T1/lmr/m/n/10 STOT (ex-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 504--504
+Underfull \hbox (badness 10000) in paragraph at lines 506--506
 \T1/lmr/m/n/10 po-si-cio-nes
  []
 
 [18]
-Underfull \hbox (badness 10000) in paragraph at lines 516--517
+Underfull \hbox (badness 10000) in paragraph at lines 518--519
 []|\T1/lmr/bx/n/10 Palabra
  []
 
 
-Underfull \hbox (badness 3179) in paragraph at lines 516--517
+Underfull \hbox (badness 3179) in paragraph at lines 518--519
 \T1/lmr/bx/n/10 de ad-ver-
  []
 
 
-Underfull \hbox (badness 6978) in paragraph at lines 522--522
+Underfull \hbox (badness 6978) in paragraph at lines 524--524
 []|\T1/lmr/m/n/10 Categoría adi-cio-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 522--523
+Underfull \hbox (badness 10000) in paragraph at lines 524--525
 []|\T1/lmr/m/n/10 Sin pa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 522--523
+Underfull \hbox (badness 10000) in paragraph at lines 524--525
 \T1/lmr/m/n/10 la-bra de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 534--534
+Underfull \hbox (badness 10000) in paragraph at lines 536--536
 []|\T1/lmr/bx/n/10 Clasificación /
  []
 
 
-Underfull \hbox (badness 6944) in paragraph at lines 534--534
+Underfull \hbox (badness 6944) in paragraph at lines 536--536
 []|\T1/lmr/bx/n/10 Autoridad com-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 537--537
+Underfull \hbox (badness 10000) in paragraph at lines 539--539
 []|\T1/lmr/m/n/10 Reglamentación de
  []
 
 
-Underfull \hbox (badness 1852) in paragraph at lines 537--537
+Underfull \hbox (badness 1852) in paragraph at lines 539--539
 \T1/lmr/m/n/10 trans-por-te (ONU /
  []
 
 
-Underfull \hbox (badness 2409) in paragraph at lines 537--537
+Underfull \hbox (badness 2409) in paragraph at lines 539--539
 \T1/lmr/m/n/10 cio-nal de Ener-gía
  []
 
 
-Underfull \hbox (badness 1661) in paragraph at lines 537--538
+Underfull \hbox (badness 1661) in paragraph at lines 539--540
 []|\T1/lmr/m/n/10 Etiquetas es-pe-cia-les de tré-bol
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 537--538
+Underfull \hbox (badness 1521) in paragraph at lines 539--540
 \T1/lmr/m/n/10 ra-diac-ti-vo (ca-te-go-rías I-blanca,
  []
 
 
-Underfull \hbox (badness 1946) in paragraph at lines 538--538
+Underfull \hbox (badness 1946) in paragraph at lines 540--540
 []|\T1/lmr/m/n/10 No in-clui-da co-mo
  []
 
 
-Underfull \hbox (badness 1270) in paragraph at lines 538--539
+Underfull \hbox (badness 1270) in paragraph at lines 540--541
 \T1/lmr/m/n/10 con-ven-cio-nal; apli-ca nor-ma-ti-va
  []
 
 [19]
-Underfull \hbox (badness 2582) in paragraph at lines 550--550
+Underfull \hbox (badness 2582) in paragraph at lines 552--552
 []|\T1/lmr/bx/n/10 Indicación de pe-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 550--551
+Underfull \hbox (badness 10000) in paragraph at lines 552--553
 []|\T1/lmr/bx/n/10 Palabra
  []
 
 
-Underfull \hbox (badness 2970) in paragraph at lines 555--555
+Underfull \hbox (badness 2970) in paragraph at lines 557--557
 \T1/lmr/m/n/10 (ga-ses) o $\OT1/lmr/m/n/10 1[]0 \OML/lmm/m/it/10 < CL[] \OMS/lm
 sy/m/n/10 ^^T
  []
 
 
-Underfull \hbox (badness 7030) in paragraph at lines 555--555
+Underfull \hbox (badness 7030) in paragraph at lines 557--557
 []|\T1/lmr/m/n/10 Nocivo si se inha-la
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 556--556
+Underfull \hbox (badness 1521) in paragraph at lines 558--558
 []|\T1/lmr/m/n/10 Hidrocarburos con vis-co-si-dad
  []
 
 
-Underfull \hbox (badness 1057) in paragraph at lines 557--557
+Underfull \hbox (badness 1057) in paragraph at lines 559--559
 []|\T1/lmr/m/n/10 Peligro pa-ra el
  []
 
 
-Underfull \hbox (badness 6094) in paragraph at lines 557--557
+Underfull \hbox (badness 6094) in paragraph at lines 559--559
 []|\T1/lmr/m/n/10 Agudo 3 /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 557--558
+Underfull \hbox (badness 10000) in paragraph at lines 559--560
 []|\T1/lmr/m/n/10 Sin pa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 557--558
+Underfull \hbox (badness 10000) in paragraph at lines 559--560
 \T1/lmr/m/n/10 la-bra de
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 557--558
+Underfull \hbox (badness 10000) in paragraph at lines 559--560
 \T1/lmr/m/n/10 ad-ver-ten-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 569--569
+Underfull \hbox (badness 10000) in paragraph at lines 571--571
 \T1/lmr/bx/n/10 sub-ca-te-go-
  []
 
 
-Underfull \hbox (badness 2582) in paragraph at lines 569--569
+Underfull \hbox (badness 2582) in paragraph at lines 571--571
 []|\T1/lmr/bx/n/10 Indicación de pe-li-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 569--570
+Underfull \hbox (badness 10000) in paragraph at lines 571--572
 []|\T1/lmr/bx/n/10 Palabra
  []
 
 
-Underfull \hbox (badness 6047) in paragraph at lines 572--572
+Underfull \hbox (badness 6047) in paragraph at lines 574--574
 []|\T1/lmr/m/n/10 Corrosivo pa-ra
- []
-
-
-Underfull \hbox (badness 2556) in paragraph at lines 573--573
-[]|\T1/lmr/m/n/10 Corrosión cu-tá-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 573--573
-[]|\T1/lmr/m/n/10 Subcategoría
- []
-
-
-Underfull \hbox (badness 2556) in paragraph at lines 574--574
-[]|\T1/lmr/m/n/10 Corrosión cu-tá-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 574--574
-[]|\T1/lmr/m/n/10 Subcategoría
  []
 
 
@@ -1578,7 +1555,27 @@ Underfull \hbox (badness 10000) in paragraph at lines 575--575
  []
 
 
-Underfull \hbox (badness 6542) in paragraph at lines 576--576
+Underfull \hbox (badness 2556) in paragraph at lines 576--576
+[]|\T1/lmr/m/n/10 Corrosión cu-tá-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 576--576
+[]|\T1/lmr/m/n/10 Subcategoría
+ []
+
+
+Underfull \hbox (badness 2556) in paragraph at lines 577--577
+[]|\T1/lmr/m/n/10 Corrosión cu-tá-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 577--577
+[]|\T1/lmr/m/n/10 Subcategoría
+ []
+
+
+Underfull \hbox (badness 6542) in paragraph at lines 578--578
 []|\T1/lmr/m/n/10 Lesiones ocu-la-
  []
 
@@ -1587,129 +1584,122 @@ Underfull \hbox (badness 6542) in paragraph at lines 576--576
 File: imagenes/tarea11_advertencia.png Graphic file (type png)
 <use imagenes/tarea11_advertencia.png>
 Package pdftex.def Info: imagenes/tarea11_advertencia.png  used on input line 6
-62.
-(pdftex.def)             Requested size: 259.6186pt x 144.89252pt.
+64.
+(pdftex.def)             Requested size: 283.22162pt x 158.06671pt.
  [23]
 <imagenes/tarea11_prohibicion.png, id=457, 1156.32pt x 931.48pt>
 File: imagenes/tarea11_prohibicion.png Graphic file (type png)
 <use imagenes/tarea11_prohibicion.png>
 Package pdftex.def Info: imagenes/tarea11_prohibicion.png  used on input line 6
-67.
-(pdftex.def)             Requested size: 259.6186pt x 209.13335pt.
+69.
+(pdftex.def)             Requested size: 283.22162pt x 228.15063pt.
 <imagenes/tarea12_auxilio.png, id=459, 1381.16pt x 770.88pt>
 File: imagenes/tarea12_auxilio.png Graphic file (type png)
 <use imagenes/tarea12_auxilio.png>
-Package pdftex.def Info: imagenes/tarea12_auxilio.png  used on input line 676.
-(pdftex.def)             Requested size: 283.22162pt x 158.06671pt.
+Package pdftex.def Info: imagenes/tarea12_auxilio.png  used on input line 678.
+(pdftex.def)             Requested size: 311.54234pt x 173.87573pt.
  [24 <./imagenes/tarea11_advertencia.png (PNG copy)> <./imagenes/tarea11_prohib
 icion.png (PNG copy)>]
-<imagenes/tarea13_obligatoriedad.png, id=469, 1381.16pt x 770.88pt>
+<imagenes/tarea13_obligatoriedad.png, id=470, 1381.16pt x 770.88pt>
 File: imagenes/tarea13_obligatoriedad.png Graphic file (type png)
 <use imagenes/tarea13_obligatoriedad.png>
 Package pdftex.def Info: imagenes/tarea13_obligatoriedad.png  used on input lin
-e 685.
-(pdftex.def)             Requested size: 283.22162pt x 158.06671pt.
- [25 <./imagenes/tarea12_auxilio.png (PNG copy)> <./imagenes/tarea13_obligatori
-edad.png (PNG copy)>]
-<imagenes/tarea14_informacion.png, id=476, 1381.16pt x 770.88pt>
+e 687.
+(pdftex.def)             Requested size: 311.54234pt x 173.87573pt.
+<imagenes/tarea14_informacion.png, id=472, 1381.16pt x 770.88pt>
 File: imagenes/tarea14_informacion.png Graphic file (type png)
 <use imagenes/tarea14_informacion.png>
 Package pdftex.def Info: imagenes/tarea14_informacion.png  used on input line 6
-94.
-(pdftex.def)             Requested size: 283.22162pt x 158.06671pt.
+96.
+(pdftex.def)             Requested size: 311.54234pt x 173.87573pt.
+ [25 <./imagenes/tarea12_auxilio.png (PNG copy)> <./imagenes/tarea13_obligatori
+edad.png (PNG copy)>]
 <imagenes/tarea15_salvamento.png, id=478, 1381.16pt x 770.88pt>
 File: imagenes/tarea15_salvamento.png Graphic file (type png)
 <use imagenes/tarea15_salvamento.png>
 Package pdftex.def Info: imagenes/tarea15_salvamento.png  used on input line 70
-3.
-(pdftex.def)             Requested size: 283.22162pt x 158.06671pt.
- [26 <./imagenes/tarea14_informacion.png (PNG copy)> <./imagenes/tarea15_salvam
-ento.png (PNG copy)>]
-<imagenes/tarea16_guantes.png, id=484, 899.36pt x 1204.5pt>
+5.
+(pdftex.def)             Requested size: 311.54234pt x 173.87573pt.
+<imagenes/tarea16_guantes.png, id=480, 899.36pt x 1204.5pt>
 File: imagenes/tarea16_guantes.png Graphic file (type png)
 <use imagenes/tarea16_guantes.png>
-Package pdftex.def Info: imagenes/tarea16_guantes.png  used on input line 712.
-(pdftex.def)             Requested size: 259.6186pt x 347.69707pt.
-
-Underfull \hbox (badness 5847) in paragraph at lines 723--723
-[]|\T1/lmr/m/n/10.95 Laboratorios clí-ni-cos, ma-ne-jo de
- []
-
-[27 <./imagenes/tarea16_guantes.png (PNG copy)>]
+Package pdftex.def Info: imagenes/tarea16_guantes.png  used on input line 714.
+(pdftex.def)             Requested size: 273.77898pt x 366.66437pt.
+ [26 <./imagenes/tarea14_informacion.png (PNG copy)> <./imagenes/tarea15_salvam
+ento.png (PNG copy)>] [27 <./imagenes/tarea16_guantes.png (PNG copy)>]
 <imagenes/tarea17_filtros.png, id=492, 1204.5pt x 899.36pt>
 File: imagenes/tarea17_filtros.png Graphic file (type png)
 <use imagenes/tarea17_filtros.png>
-Package pdftex.def Info: imagenes/tarea17_filtros.png  used on input line 732.
-(pdftex.def)             Requested size: 259.6186pt x 193.85266pt.
+Package pdftex.def Info: imagenes/tarea17_filtros.png  used on input line 734.
+(pdftex.def)             Requested size: 283.22162pt x 211.47313pt.
  [28 <./imagenes/tarea17_filtros.png (PNG copy)>]
-Underfull \hbox (badness 4608) in paragraph at lines 765--765
+Underfull \hbox (badness 4608) in paragraph at lines 767--767
 []|\T1/lmr/m/n/10 Protección con-tra in-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 766--766
+Underfull \hbox (badness 10000) in paragraph at lines 768--768
 []|\T1/lmr/m/n/10 Dióxido de car-bono
  []
 
 
-Underfull \hbox (badness 6428) in paragraph at lines 768--768
+Underfull \hbox (badness 6428) in paragraph at lines 770--770
 []|\T1/lmr/m/n/10 Café / ma-
  []
 
 
-Underfull \hbox (badness 4492) in paragraph at lines 771--772
+Underfull \hbox (badness 4492) in paragraph at lines 773--774
 []|\T1/lmr/m/n/10 Gases iner-tes (ar-gón,
  []
 
-[29] [30] [31]
-<imagenes/tarea21_seguridad_1.png, id=538, 1381.16pt x 770.88pt>
+[29] [30]
+<imagenes/tarea21_seguridad_1.png, id=534, 1381.16pt x 770.88pt>
 File: imagenes/tarea21_seguridad_1.png Graphic file (type png)
 <use imagenes/tarea21_seguridad_1.png>
 Package pdftex.def Info: imagenes/tarea21_seguridad_1.png  used on input line 8
-43.
-(pdftex.def)             Requested size: 212.41261pt x 118.54414pt.
-<imagenes/tarea21_seguridad_2.png, id=539, 1204.5pt x 899.36pt>
+45.
+(pdftex.def)             Requested size: 259.6186pt x 144.89252pt.
+<imagenes/tarea21_seguridad_2.png, id=535, 1204.5pt x 899.36pt>
 File: imagenes/tarea21_seguridad_2.png Graphic file (type png)
 <use imagenes/tarea21_seguridad_2.png>
 Package pdftex.def Info: imagenes/tarea21_seguridad_2.png  used on input line 8
-47.
-(pdftex.def)             Requested size: 212.41261pt x 158.59799pt.
-<imagenes/tarea21_seguridad_3.png, id=540, 1381.16pt x 770.88pt>
+49.
+(pdftex.def)             Requested size: 259.6186pt x 193.85266pt.
+ [31 <./imagenes/tarea21_seguridad_1.png (PNG copy)>]
+<imagenes/tarea21_seguridad_3.png, id=546, 1381.16pt x 770.88pt>
 File: imagenes/tarea21_seguridad_3.png Graphic file (type png)
 <use imagenes/tarea21_seguridad_3.png>
 Package pdftex.def Info: imagenes/tarea21_seguridad_3.png  used on input line 8
-51.
-(pdftex.def)             Requested size: 212.41261pt x 118.54414pt.
- [32 <./imagenes/tarea21_seguridad_1.png (PNG copy)> <./imagenes/tarea21_seguri
-dad_2.png (PNG copy)>]
-<imagenes/tarea21_seguridad_4.png, id=552, 1381.16pt x 770.88pt>
+53.
+(pdftex.def)             Requested size: 259.6186pt x 144.89252pt.
+<imagenes/tarea21_seguridad_4.png, id=547, 1381.16pt x 770.88pt>
 File: imagenes/tarea21_seguridad_4.png Graphic file (type png)
 <use imagenes/tarea21_seguridad_4.png>
 Package pdftex.def Info: imagenes/tarea21_seguridad_4.png  used on input line 8
-55.
-(pdftex.def)             Requested size: 212.41261pt x 118.54414pt.
-<imagenes/tarea21_seguridad_5.png, id=553, 1027.84pt x 1027.84pt>
+57.
+(pdftex.def)             Requested size: 259.6186pt x 144.89252pt.
+ [32 <./imagenes/tarea21_seguridad_2.png (PNG copy)> <./imagenes/tarea21_seguri
+dad_3.png (PNG copy)> <./imagenes/tarea21_seguridad_4.png (PNG copy)>]
+<imagenes/tarea21_seguridad_5.png, id=555, 1027.84pt x 1027.84pt>
 File: imagenes/tarea21_seguridad_5.png Graphic file (type png)
 <use imagenes/tarea21_seguridad_5.png>
 Package pdftex.def Info: imagenes/tarea21_seguridad_5.png  used on input line 8
-59.
-(pdftex.def)             Requested size: 212.41261pt x 212.40239pt.
- [33 <./imagenes/tarea21_seguridad_3.png (PNG copy)> <./imagenes/tarea21_seguri
-dad_4.png (PNG copy)> <./imagenes/tarea21_seguridad_5.png (PNG copy)>]
-<imagenes/tarea21_transporte.png, id=561, 1381.16pt x 770.88pt>
+61.
+(pdftex.def)             Requested size: 259.6186pt x 259.6099pt.
+<imagenes/tarea21_transporte.png, id=556, 1381.16pt x 770.88pt>
 File: imagenes/tarea21_transporte.png Graphic file (type png)
 <use imagenes/tarea21_transporte.png>
 Package pdftex.def Info: imagenes/tarea21_transporte.png  used on input line 86
-4.
-(pdftex.def)             Requested size: 212.41261pt x 118.54414pt.
- [34 <./imagenes/tarea21_transporte.png (PNG copy)>]
+6.
+(pdftex.def)             Requested size: 259.6186pt x 144.89252pt.
+ [33 <./imagenes/tarea21_seguridad_5.png (PNG copy)> <./imagenes/tarea21_transp
+orte.png (PNG copy)>]
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 8
-91.
+92.
+
 (/usr/share/texmf/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) [35
-
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}] [36] (./main.aux
+) [34{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}] [35] (./main.aux
 LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
 )
@@ -1718,16 +1708,16 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: B5C1C8B4139376EB2F84F1D9CAAB5374;7459.
+(rerunfilecheck)             Checksum: C362DF99F15FB4075ECA56CEF4E6EE0D;7459.
  ) 
 Here is how much of TeX's memory you used:
- 33025 strings out of 476120
- 654555 string characters out of 5793657
+ 33024 strings out of 476120
+ 654548 string characters out of 5793657
  1952975 words of memory out of 5000000
  54331 multiletter control sequences out of 15000+600000
  629429 words of font info for 75 fonts, out of 8000000 for 9000
  40 hyphenation exceptions out of 8191
- 93i,12n,99p,1001b,654s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 93i,13n,99p,1001b,662s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx8.pfb></us
 r/share/texmf/fonts/type1/public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/pu
@@ -1737,10 +1727,10 @@ mr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fo
 nts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy7.pf
 b></usr/share/texmf/fonts/type1/public/lm/lmtk10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmtt10.pfb>
-Output written on main.pdf (37 pages, 14864015 bytes).
+Output written on main.pdf (36 pages, 14863380 bytes).
 PDF statistics:
- 723 PDF objects out of 1000 (max. 8388607)
- 588 compressed objects within 6 object streams
- 184 named destinations out of 1000 (max. 500000)
+ 716 PDF objects out of 1000 (max. 8388607)
+ 582 compressed objects within 6 object streams
+ 183 named destinations out of 1000 (max. 500000)
  12744 words of extra memory for PDF output out of 14400 (max. 10000000)
 

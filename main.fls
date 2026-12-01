@@ -376,23 +376,43 @@ INPUT .\imagenes\extintores.png
 INPUT .\imagenes\extintores.png
 INPUT .\imagenes\extintores.png
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbx8.tfm
-INPUT .\imagenes\tarea2_sga_pictogramas.jpg
-INPUT .\imagenes\tarea2_sga_pictogramas.jpg
-INPUT .\imagenes\tarea2_sga_pictogramas.jpg
-INPUT .\imagenes\tarea2_sga_pictogramas.jpg
-INPUT .\imagenes\tarea2_sga_pictogramas.jpg
-INPUT .\imagenes\tarea2_sga_pictogramas.jpg
-INPUT .\imagenes\tarea2_onu_pictogramas.jpg
-INPUT .\imagenes\tarea2_onu_pictogramas.jpg
-INPUT .\imagenes\tarea2_onu_pictogramas.jpg
-INPUT .\imagenes\tarea2_onu_pictogramas.jpg
-INPUT .\imagenes\tarea2_onu_pictogramas.jpg
-INPUT .\imagenes\tarea2_onu_pictogramas.jpg
+INPUT .\imagenes\tarea2_sga_pictogramas.png
+INPUT .\imagenes\tarea2_sga_pictogramas.png
+INPUT .\imagenes\tarea2_sga_pictogramas.png
+INPUT .\imagenes\tarea2_sga_pictogramas.png
+INPUT .\imagenes\tarea2_sga_pictogramas.png
+INPUT .\imagenes\tarea2_sga_pictogramas.png
+INPUT .\imagenes\tarea2_onu_pictogramas.png
+INPUT .\imagenes\tarea2_onu_pictogramas.png
+INPUT .\imagenes\tarea2_onu_pictogramas.png
+INPUT .\imagenes\tarea2_onu_pictogramas.png
+INPUT .\imagenes\tarea2_onu_pictogramas.png
+INPUT .\imagenes\tarea2_onu_pictogramas.png
+INPUT .\imagenes\tarea2_directiva_europea.png
+INPUT .\imagenes\tarea2_directiva_europea.png
+INPUT .\imagenes\tarea2_directiva_europea.png
+INPUT .\imagenes\tarea2_directiva_europea.png
+INPUT .\imagenes\tarea2_directiva_europea.png
+INPUT .\imagenes\tarea2_directiva_europea.png
+INPUT .\imagenes\tarea2_nfpa_704.png
+INPUT .\imagenes\tarea2_nfpa_704.png
+INPUT .\imagenes\tarea2_nfpa_704.png
+INPUT .\imagenes\tarea2_nfpa_704.png
+INPUT .\imagenes\tarea2_nfpa_704.png
+INPUT .\imagenes\tarea2_nfpa_704.png
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmri10.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr10.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr7.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr5.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi10.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi7.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi5.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy10.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy7.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy5.tfm
 INPUT C:\Program Files\MiKTeX\tex\latex\lm\t1lmtt.fd
 INPUT C:\Program Files\MiKTeX\tex\latex\lm\t1lmtt.fd
 INPUT C:\Program Files\MiKTeX\tex\latex\lm\t1lmtt.fd
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmtti10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmtk10.tfm
 INPUT .\etiquetasga.jpg
 INPUT .\etiquetasga.jpg
@@ -406,20 +426,95 @@ INPUT .\Pendon-Incompatibilidad-final.pdf
 INPUT .\Pendon-Incompatibilidad-final.pdf
 INPUT .\Pendon-Incompatibilidad-final.pdf
 INPUT .\Pendon-Incompatibilidad-final.pdf
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr5.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi5.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy5.tfm
 INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-mathsy.enc
 INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-rm.enc
 INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-mathit.enc
+INPUT .\imagenes\tarea11_advertencia.png
+INPUT .\imagenes\tarea11_advertencia.png
+INPUT .\imagenes\tarea11_advertencia.png
+INPUT .\imagenes\tarea11_advertencia.png
+INPUT .\imagenes\tarea11_advertencia.png
+INPUT .\imagenes\tarea11_advertencia.png
+INPUT .\imagenes\tarea11_prohibicion.png
+INPUT .\imagenes\tarea11_prohibicion.png
+INPUT .\imagenes\tarea11_prohibicion.png
+INPUT .\imagenes\tarea11_prohibicion.png
+INPUT .\imagenes\tarea11_prohibicion.png
+INPUT .\imagenes\tarea11_prohibicion.png
+INPUT .\imagenes\tarea12_auxilio.png
+INPUT .\imagenes\tarea12_auxilio.png
+INPUT .\imagenes\tarea12_auxilio.png
+INPUT .\imagenes\tarea12_auxilio.png
+INPUT .\imagenes\tarea12_auxilio.png
+INPUT .\imagenes\tarea12_auxilio.png
+INPUT .\imagenes\tarea13_obligatoriedad.png
+INPUT .\imagenes\tarea13_obligatoriedad.png
+INPUT .\imagenes\tarea13_obligatoriedad.png
+INPUT .\imagenes\tarea13_obligatoriedad.png
+INPUT .\imagenes\tarea13_obligatoriedad.png
+INPUT .\imagenes\tarea13_obligatoriedad.png
+INPUT .\imagenes\tarea14_informacion.png
+INPUT .\imagenes\tarea14_informacion.png
+INPUT .\imagenes\tarea14_informacion.png
+INPUT .\imagenes\tarea14_informacion.png
+INPUT .\imagenes\tarea14_informacion.png
+INPUT .\imagenes\tarea14_informacion.png
+INPUT .\imagenes\tarea15_salvamento.png
+INPUT .\imagenes\tarea15_salvamento.png
+INPUT .\imagenes\tarea15_salvamento.png
+INPUT .\imagenes\tarea15_salvamento.png
+INPUT .\imagenes\tarea15_salvamento.png
+INPUT .\imagenes\tarea15_salvamento.png
+INPUT .\imagenes\tarea16_guantes.png
+INPUT .\imagenes\tarea16_guantes.png
+INPUT .\imagenes\tarea16_guantes.png
+INPUT .\imagenes\tarea16_guantes.png
+INPUT .\imagenes\tarea16_guantes.png
+INPUT .\imagenes\tarea16_guantes.png
+INPUT .\imagenes\tarea17_filtros.png
+INPUT .\imagenes\tarea17_filtros.png
+INPUT .\imagenes\tarea17_filtros.png
+INPUT .\imagenes\tarea17_filtros.png
+INPUT .\imagenes\tarea17_filtros.png
+INPUT .\imagenes\tarea17_filtros.png
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr7.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr8.tfm
+INPUT .\imagenes\tarea21_seguridad_1.png
+INPUT .\imagenes\tarea21_seguridad_1.png
+INPUT .\imagenes\tarea21_seguridad_1.png
+INPUT .\imagenes\tarea21_seguridad_1.png
+INPUT .\imagenes\tarea21_seguridad_1.png
+INPUT .\imagenes\tarea21_seguridad_1.png
+INPUT .\imagenes\tarea21_seguridad_2.png
+INPUT .\imagenes\tarea21_seguridad_2.png
+INPUT .\imagenes\tarea21_seguridad_2.png
+INPUT .\imagenes\tarea21_seguridad_2.png
+INPUT .\imagenes\tarea21_seguridad_2.png
+INPUT .\imagenes\tarea21_seguridad_2.png
+INPUT .\imagenes\tarea21_seguridad_3.png
+INPUT .\imagenes\tarea21_seguridad_3.png
+INPUT .\imagenes\tarea21_seguridad_3.png
+INPUT .\imagenes\tarea21_seguridad_3.png
+INPUT .\imagenes\tarea21_seguridad_3.png
+INPUT .\imagenes\tarea21_seguridad_3.png
+INPUT .\imagenes\tarea21_seguridad_4.png
+INPUT .\imagenes\tarea21_seguridad_4.png
+INPUT .\imagenes\tarea21_seguridad_4.png
+INPUT .\imagenes\tarea21_seguridad_4.png
+INPUT .\imagenes\tarea21_seguridad_4.png
+INPUT .\imagenes\tarea21_seguridad_4.png
+INPUT .\imagenes\tarea21_seguridad_5.png
+INPUT .\imagenes\tarea21_seguridad_5.png
+INPUT .\imagenes\tarea21_seguridad_5.png
+INPUT .\imagenes\tarea21_seguridad_5.png
+INPUT .\imagenes\tarea21_seguridad_5.png
+INPUT .\imagenes\tarea21_seguridad_5.png
+INPUT .\imagenes\tarea21_transporte.png
+INPUT .\imagenes\tarea21_transporte.png
+INPUT .\imagenes\tarea21_transporte.png
+INPUT .\imagenes\tarea21_transporte.png
+INPUT .\imagenes\tarea21_transporte.png
+INPUT .\imagenes\tarea21_transporte.png
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmri10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmtt10.tfm
 INPUT C:\Program Files\MiKTeX\tex\latex\lm\ts1lmr.fd
@@ -456,5 +551,3 @@ INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmtk10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmtk10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmtt10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmtt10.pfb
-INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmtti10.pfb
-INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmtti10.pfb
