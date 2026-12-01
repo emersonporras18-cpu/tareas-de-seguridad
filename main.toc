@@ -16,9 +16,9 @@
 \contentsline {section}{Tarea 14. Señales de información}{26}{figure.caption.58}%
 \contentsline {section}{Tarea 15. Señales de salvamento}{26}{figure.caption.59}%
 \contentsline {section}{Tarea 16. Clasificación de guantes de seguridad}{27}{figure.caption.60}%
-\contentsline {section}{Tarea 17. Filtros para caretas de laboratorio}{27}{table.caption.62}%
-\contentsline {section}{Tarea 18. Código de colores de ductos y tuberías}{28}{table.caption.64}%
-\contentsline {section}{Tarea 19. Definiciones de higiene y seguridad industrial}{29}{table.14}%
+\contentsline {section}{Tarea 17. Filtros para caretas de laboratorio}{28}{table.caption.62}%
+\contentsline {section}{Tarea 18. Código de colores de ductos y tuberías}{29}{table.caption.64}%
+\contentsline {section}{Tarea 19. Definiciones de higiene y seguridad industrial}{30}{table.14}%
 \contentsline {section}{Tarea 20. Botiquín de emergencia}{30}{table.14}%
-\contentsline {section}{Tarea 21. Señalización de seguridad en el edificio de Química y en el transporte}{31}{section*.67}%
-\contentsline {section}{Referencias}{34}{section*.76}%
+\contentsline {section}{Tarea 21. Señalización de seguridad en el edificio de Química y en el transporte}{32}{section*.67}%
+\contentsline {section}{Referencias}{35}{section*.76}%
