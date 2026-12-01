@@ -4,7 +4,7 @@ Repositorio con el documento LaTeX de tareas de seguridad y sus archivos auxilia
 
 ## Contenido
 
-- `main.tex`: documento principal (tareas 1–10, anexo del pendón de incompatibilidad).
+- `main.tex`: documento principal (tareas 1–21, anexo del pendón de incompatibilidad y referencias consolidadas).
 - `main.pdf`: PDF generado.
 - `etiquetasga.jpg`, `etiquetasga.webp`: imagen de la etiqueta SGA (el `.jpg` es la versión convertida para `pdflatex`; el `.webp` es el original).
 - `Pendon-Incompatibilidad-final.pdf`: póster de incompatibilidad incrustado en el anexo.
